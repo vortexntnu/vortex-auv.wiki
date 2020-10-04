@@ -1,1 +1,1 @@
-# Smart headline
+This page should explain everything one needs to know for using our software, as well as which solutions we went for and why. Sections on solutions should link to the theory page where applicable
