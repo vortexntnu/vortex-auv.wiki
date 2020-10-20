@@ -48,15 +48,16 @@ Integral windup is a phenomenon that can be happened when large changes in setpo
 </div> 
 
 Lyapunov function is used to decide if the control system is stable or not. Lyapunov function, the sum of potential and kinetic energy was used for this PID controller.
+<br/><br/>
 <img src="https://latex.codecogs.com/gif.latex?V_1%20%3D%20%5Cfrac%7B1%7D%7B2%7D%28%5Cnu%5ETM%5Cnu&plus;z_1%5ETK_1z_1%29" />
-<br/>
+<br/><br/>
 By applying Lasalle's invariant theorem the controller achieves LAS(Local Asymptotically Stable) state.
 Basically, this code is based on nonlinear pd quaternion controller, from the thesis of Fossen, Fjellstad, O.-E. and T. I. Fossen (1994). Quaternion Feedback Regulation of Underwater Vehicles, Proceedings
 of the 3rd IEEE Conference on Control Applications (CCA'94), Glasgow, August 24-26, 1994, pp. 857-862<br/>
 however Kristoffer Rakstad Solberg who wrote this code added integral action to diminish disturbance caused by wind and waves. So the final PID controller looks like this.
 <br/><br/>
 <img src="https://latex.codecogs.com/gif.latex?%5Ctau_%7BP%20I%20D%7D%3D-K_%7Bd%7D%20v-K_%7Bp%7D%28q%29%20z_%7B2%7D&plus;g%28q%29-K_%7Bi%7D%28q%29%20%5Cint_%7B0%7D%5E%7Bt%7D%20%5Ctilde%7Bz%7D_%7B2%7D%28%5Ctau%29%20d%20%5Ctau" >
-<br/>
+<br/><br/>
 Let’s look into the error vector z which is described in line from 97 to 108.<br/>
 <br/>
 <div class="text-blue">
