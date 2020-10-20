@@ -99,7 +99,7 @@ sgn  function returns the sign of value.
   <a href="#" class="text-inherit">Line 125 ~ 137</a>
 </div>
 circleOfAcceptance function returns acceptable distance between current position and desired position which is lower than pre-defined value R. A new setpoint is released whenever the vehicle is within the boundaries of the sphere of acceptance
-<br/>
+<br/><br/>
 <img src="https://latex.codecogs.com/gif.latex?distance%20%3D%5Csqrt%7B%28x_1-x_1_d%29%5E2&plus;%28x_2-x_2_d%29%5E2&plus;%28x_3-x_3_d%29%5E2%7D" >
 <br/><br/>
 <div class="text-blue">
