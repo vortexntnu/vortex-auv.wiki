@@ -69,7 +69,7 @@ Proportional gain matrix is described in this line.
   <a href="#" class="text-inherit">Line 71 ~ 75</a>
 </div> 
 Integral gain matrix is described in this line.
-<br/>
+<br/><br/>
 <img src="https://latex.codecogs.com/gif.latex?K_%7BI%7D%28q%29%3D%5Cleft%5B%5Cbegin%7Barray%7D%7Bcc%7D%20R%5E%7BT%7D%28%5Cboldsymbol%7Bq%7D%29%20K_%7Bi%7D%20%26%200_%7B3%20%5Ctimes%203%7D%20%5C%5C%200_%7B3%20%5Ctimes%203%7D%20%26%20m_c%20I_%7B3%20%5Ctimes%203%7D%20%5Cend%7Barray%7D%5Cright%5D" />
 <br/><br/>
 <div class="text-blue">
@@ -106,6 +106,7 @@ circleOfAcceptance function returns acceptable distance between current position
   <a href="#" class="text-inherit">Line 140 ~ 159</a>
 </div>
 Tustin's method was used for transform continuous time system to discrete time system in reference model. I won't go into too much in this theory. But by choosing the damping ratio as 1.0 and natural frequency as 0.1 we can get a critically damped and rapid reference model. By using Matlab, we can get the transfer function as 
+<br/><br/>
 <img src="https://latex.codecogs.com/gif.latex?%5Cfrac%7Bx_%7Bd%7D%7D%7Bx_%7Br%20e%20f%7D%7D%28z%29%3D%5Cfrac%7B6.219%20%5Ctimes%2010%5E%7B-6%7D%20z%5E%7B2%7D&plus;1.244%20%5Ctimes%2010%5E%7B-5%7D%20z&plus;6.219%20%5Ctimes%2010%5E%7B-6%7D%7D%7Bz%5E%7B2%7D-1.99%20z&plus;0.99%7D" >
 <br/>
 As we can see in the code the reference model can be calculated.
