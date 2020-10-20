@@ -64,7 +64,7 @@ Let’s look into the error vector z which is described in line from 97 to 108.<
   <a href="#" class="text-inherit">Line 65 ~ 69</a>
 </div> 
 Proportional gain matrix is described in this line. 
-<br/>
+<br/><br/>
 <img src="https://latex.codecogs.com/gif.latex?K_%7Bp%7D%28q%29%3D%5Cleft%5B%5Cbegin%7Barray%7D%7Bcc%7D%20R%5E%7BT%7D%28%5Cboldsymbol%7Bq%7D%29%20K_%7Bx%7D%20%26%200_%7B3%20%5Ctimes%203%7D%20%5C%5C%200_%7B3%20%5Ctimes%203%7D%20%26%20c%20I_%7B3%20%5Ctimes%203%7D%20%5Cend%7Barray%7D%5Cright%5D" />
 <br/><br/>
 <div class="text-blue">
