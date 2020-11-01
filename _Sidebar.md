@@ -2,6 +2,7 @@
 
 
 Development Guidelines
+- [[Github]]
 
 User Manual
 - [[Subsection 1.1]]
