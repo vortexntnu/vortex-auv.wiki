@@ -4,7 +4,7 @@
 Development Guidelines
 - [[GitHub]]
 - [[Python]]
-- [[C++]]
+- [C++](Cpp)
 
 User Manual
 - [[Subsection 1.1]]
