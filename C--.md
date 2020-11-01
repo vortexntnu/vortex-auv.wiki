@@ -21,8 +21,13 @@ We require that three pieces of documentation are provided for every package:
 
 Note that all the docstrings should be written in the header (.h) files. Any helper functions in the source files do not need to follow the same style of documentation. The documentation style must follow the Doxygen guidelines. Below you will find an example of how this can be done.
  
-## Doxygen example
+## Doxygen
+As highlighted in the example below, the most important commands to include are:
 
+1. File: Without the file command, your file will not be included when the documentation is generated
+2. Brief: Every file, function, class, struct etc. should have a brief containing the most important information about it
+3. Param: Every parameter that a function takes should be given a short explanation.
+4. Return: The return values of functions should be explained
 ```    
 /**
  * @file
@@ -84,14 +89,5 @@ public:
  int var2; /** A simple description of a variable*/
 }​​​​;
 ```
- 
-The most important commands to include are:
-
-1. File: Without the file command, your file will not be included when the documentation is generated
-2. Brief: Every file, function, class, struct etc. should have a brief containing the most important information about it
-3. Param: Every parameter that a function takes should be given a short explanation.
-4. Return: The return values of functions should be explained
-
- 
  
 If you are more interested in the capabilities of Doxygen, feel free to read through [the manual](https://www.doxygen.nl/manual/). Warning: The manual contains a lot of in-depth information - much more than what we require.
