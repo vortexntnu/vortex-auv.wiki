@@ -10,7 +10,7 @@ User Manual
 
 Documentation
 -[[AUV setup]]
--[[Manipulators]]
+-[Manipulators]
 -[[Mission]]
 -[[Motion]]
 -[[Navigation]]
