@@ -5,8 +5,8 @@ Most of the things in linux are done thorugh the Terminal. Here is a list of the
 |:---------------------|:-----------------------------------------------------------------|
 |ls 	               | Lists files and folders                                          |
 |cd 	               | Change the working directory to \<folder>                        |
-|cp \<src>\ <dest>     | Copies \<src> to \<dest>                                         |
-|mv \<src>\ <dest> 	   | Moves \<src> to \<dest>                                          |
+|cp \<src> \<dest>     | Copies \<src> to \<dest>                                         |
+|mv \<src> \<dest> 	   | Moves \<src> to \<dest>                                          |
 |sudo 	               | Executes the command as the root user                            |
 |mkdir \<directory>    | Creates a directory in your working directory named \<directory> |
 |rm -rf \<directory>   | Remove \<directory>                                              |
