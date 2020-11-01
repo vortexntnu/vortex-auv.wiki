@@ -9,5 +9,5 @@ Should contain a collection of the various roslaunch information in the differen
 **Documentation**
 Should contain high level diagrams of the codebase, and offer a bit more details surrounding implementation details. This should still be a slight level above the documentation in the source code.
 
-**Theory**
+**Theory and resources**
 Any and all theory needed to understand the underlying fundementals for the AUVs operation. This may contain links to papers, or paraphrases of textbooks, or anything else we see fit. Stuff like git, linux and ROS basics is also covered here.

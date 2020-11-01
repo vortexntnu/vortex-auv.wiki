@@ -17,6 +17,7 @@ Documentation
 - [[Object detection]]
 
 
-Theory
-
+Theory and Resources
+- [[ROS]]
 - [Quaternion PID Controller](quaternion_pd_controller)
+
