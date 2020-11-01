@@ -9,12 +9,12 @@ User Manual
 
 
 Documentation
--[[AUV setup]]
--[Manipulators]
--[[Mission]]
--[[Motion]]
--[[Navigation]]
--[[Object detection]]
+- [[AUV setup]]
+- [[Manipulators]]
+- [[Mission]]
+- [[Motion]]
+- [[Navigation]]
+- [[Object detection]]
 
 
 Theory
