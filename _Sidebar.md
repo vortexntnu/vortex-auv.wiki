@@ -19,4 +19,4 @@ Documentation
 
 Theory
 
--[Quaternion PID Controller](quaternion_pd_controller)
+- [Quaternion PID Controller](quaternion_pd_controller)
