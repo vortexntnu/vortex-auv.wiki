@@ -1,4 +1,4 @@
-### Workflow
+## Workflow
 
 We use GitHub to ensure good workflow in our software team. It goes as follows:
 
@@ -18,7 +18,7 @@ Before code you write is accepted into the project, it has to pass a code review
  
  ![Image not found](https://user-images.githubusercontent.com/48532094/97811123-c1eb2b00-1c78-11eb-8b84-21d7f4e1c14c.png "A generalization of the GitHub workflow") 
 
-### Branch naming
+## Branch naming
 
 The following are examples of the established naming practice:
 
@@ -47,7 +47,7 @@ For smaller fixes, typically a detail that was forgotten on the last commit, wri
 debug: <what small thing this commit fixes>
 ```
  
-### Readme
+## Readme
 Every package should contain a readme. The content of the readme should follow, but is not limited to, the following template:
 
 ```
