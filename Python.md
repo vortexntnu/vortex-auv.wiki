@@ -18,8 +18,7 @@ We require that three pieces of documentation are provided for every package:
 2. A docstring at the top of every file
 3. A docstring for every function and class
 
-[Some python docstring styleguides](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
-
+Some python docstring styleguides can be found [here](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
  
 ### PEP 20 -- The Zen of Python  
 
