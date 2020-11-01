@@ -3,6 +3,8 @@
 
 Development Guidelines
 - [[GitHub]]
+- [[Python]]
+- [[C++]]
 
 User Manual
 - [[Subsection 1.1]]
