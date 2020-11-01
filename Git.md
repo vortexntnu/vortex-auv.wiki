@@ -1,5 +1,5 @@
 
-### Some common git commands
+## Common git commands
 | **Command**     	                      | **Description**                                                    |
 |:----------------------------------------|:-------------------------------------------------------------------|
 | git clone \<repository> 	              | Adds copy of \<repository> to current folder                       |
