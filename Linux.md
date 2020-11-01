@@ -1,18 +1,18 @@
 ### Useful Linux commands
 Most of the things in linux are done thorugh the Terminal. Here is a list of the most used commands:
  
-| **Command**         | **Description**                                                     |
-|:--------------------|-----------------------------------------------------------------|
-|ls 	              | Lists files and folders                                         |
-|cd 	              | Change the working directory to <folder>                        |
-|cp <src><dest>       |	Copies <src> to <dest>                                          |
-|mv <src> <dest> 	  | Moves <src> to <dest>                                           |
-|sudo 	              | Executes the command as the root user                           |
-|mkdir<directory> 	  | Creates a directory in your working directory named <directory> |
-|rm -rf <directory>   |	Remove <directory>                                              |
-|gedit or nano <file> | Opens a text editor to edit <file>                              |
-|sudo apt <program>   |	Installs <program> in Ubuntu                                    |
-|chmd +x <file> 	  | Makes <file> executable                                         |
+| **Command**          | **Description**                                                  |
+|:---------------------|:-----------------------------------------------------------------|
+|ls 	               | Lists files and folders                                          |
+|cd 	               | Change the working directory to \<folder>                        |
+|cp \<src>\ <dest>     | Copies \<src> to \<dest>                                         |
+|mv \<src>\ <dest> 	   | Moves \<src> to \<dest>                                          |
+|sudo 	               | Executes the command as the root user                            |
+|mkdir \<directory>    | Creates a directory in your working directory named \<directory> |
+|rm -rf \<directory>   | Remove \<directory>                                              |
+|gedit or nano \<file> | Opens a text editor to edit \<file>                              |
+|sudo apt \<program>   | Installs \<program> in Ubuntu                                    |
+|chmd +x \<file> 	   | Makes \<file> executable                                         |
  
 
 ### Sourcing

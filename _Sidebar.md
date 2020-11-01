@@ -18,7 +18,7 @@ Documentation
 
 
 Theory and Resources
-- [[ROS]]
 - [[Linux]]
+- [[ROS]]
 - [Quaternion PID Controller](quaternion_pd_controller)
 
