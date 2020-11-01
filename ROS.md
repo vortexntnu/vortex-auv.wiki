@@ -1,10 +1,8 @@
 
 Lecture series on ROS programming:
 https://www.youtube.com/playlist?list=PLE-BQwvVGf8HOvwXPgtDfWoxd4Cc6ghiP
- 
-ROS book with projects:
-pdf can be found in general -> files -> resources
- 
+
+
 Official ROS beginner tutorials (skip intermediate):
 http://wiki.ros.org/ROS/Tutorials
  
