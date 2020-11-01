@@ -1,4 +1,4 @@
-### Useful Linux commands
+## Useful Linux commands
 Most of the things in linux are done thorugh the Terminal. Here is a list of the most used commands:
  
 | **Command**          | **Description**                                                  |
@@ -15,7 +15,7 @@ Most of the things in linux are done thorugh the Terminal. Here is a list of the
 |chmd +x \<file> 	   | Makes \<file> executable                                         |
  
 
-### Sourcing
+## Sourcing
 The terminal needs to know the location of the ros installation and the current workspace. This is done by adding the locations to the bashrc file, which is run everytime a terminal window is stared. This process is called sourcing. 
  
 The following command can be used to edit the bashrc file (use gedit, nano or vim as editor)
