@@ -50,7 +50,7 @@ public:
  enum example_enum {​​​​
      val1, /**< enum value val1. */
      val2, /**< enum value val2. */
-     val3 /**< enum value val3. */
+     val3  /**< enum value val3. */
  }​​​​
  *enum_ptr, /**< enum pointer. Details. */
   enum_var; /**< enum variable. Details. */
