@@ -33,20 +33,25 @@ When creating a new branch to work on a specific issue, tag the related issue(s)
 
 addressing issue #\<number>
 
-Commit style
+## Commit style
 
-It is seen as bad practice to commit code that does not function, and very bad practice to commit code that does not compile.
+Once you have created your own branch, you can practically do whatever you like to it, without causing any problems in the master and development branches. However, there are a few things to keep in mind when it comes to committing:
 
-A good commit message describes what changes the commit makes, eg:
-
+* It is seen as bad practice to commit code that does not function
+* Even worse is to commit code that does not compile
+* A good commit message describes what changes the commit makes, eg:
+```
 cleans up launch file structure
+```
 
-For smaller fixes, typically a detail that was forgotten on the last commit, write a message like
+* For smaller fixes, typically a detail that was forgotten on the last commit, write a message like
 
 ```
 debug: <what small thing this commit fixes>
 ```
- 
+
+* Once you have committed many changes locally, it might be a good idea to push your commits to your branch on GitHub. This ensures that your progress is not lost in the event of data loss on your own end. 
+
 ## Readme
 Every package should contain a readme. The content of the readme should follow, but is not limited to, the following template:
 
