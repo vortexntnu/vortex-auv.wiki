@@ -31,7 +31,7 @@ source /opt/ros/<ros distro>/setup.bash
 source ~/<current workspace>/devel/setup.bash
 ```
  
-Remember to reopen the terminal or to rerun bashrc after changing it eg
+Remember to reopen the terminal or to rerun bashrc after changing it. Rerunning bashrc can be done by:
 
 ```
 source ~/.bashrc
