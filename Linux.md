@@ -42,7 +42,7 @@ source ~/.bashrc
 During robosub it can be practical to set a script to run automatically when the system starts. This can be done in the following steps
 
 1. Create a script that launches the desired AUV software
-2. Create a service file (like in the example below) and point it to the launch script from step 1  
+2. Create a service file (like `auv_startup.service` below) and point it to the launch script from step 1  
 3. Move the service file to <TODO: add the right path, its in system somewhere>  
 4. Use `sudo systemctl enable manta_start.service` to start, stop, enable and disable the service. Enable and diable change startup behaviour.
 
