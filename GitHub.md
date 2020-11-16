@@ -2,7 +2,7 @@
 
 We use GitHub to ensure good workflow in our software team. It goes as follows:
 
-1. Find a issue to work on
+1. Find an issue to work on
 2. Make a branch for your issue
 3. Commit changes you make to the code to that branch. Make many small commits to clarify the progress. 
 4. When the issue is solved, make a pull request and link it to the issue. Assign relevant people (at least one) as code reviewers. Discuss the changes with the reviewer and make improvements.
