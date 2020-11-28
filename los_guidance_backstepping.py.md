@@ -17,3 +17,8 @@ Wrench : This represents force in free space, separated into its linear and angu
 PoseStamped : A Pose with reference coordinate frame and timestamp
 <br/>
 Pose : A representation of pose in free space, composed of position and orientation. 
+
+tf.transformations.euler_from_quaternion(quaternion, axes='sxyz')
+Return Euler angles from quaternion for specified axis sequence.
+tf.transformations.quaternion_from_euler(ai, aj, ak, axes='sxyz')
+Return quaternion from Euler angles and axis sequence.
