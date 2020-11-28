@@ -2,10 +2,11 @@
   <a href="#" class="text-inherit">Module explanations line 9 ~ line 24</a>
 </div>
 
-Vortex_msgs.msgs
-<br/>
-: contains all custom ROS message types used in all workspaces, PropulsionCommand.msg
-Provides normalized motion command in float64 type and control mode in bool type
+vortex_msgs.msgs
+> contains all custom ROS message types used in all workspaces, 
+
+PropulsionCommand.msg
+> Provides normalized motion command in float64 type and control mode in bool type
 
 nav_msgs 
 <br/>
