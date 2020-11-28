@@ -104,6 +104,10 @@ Euler_from_quaternion From tf.transformations, euler angle yaw can be calculated
 
 lookaheadBasedSteering
 > lookahead-based steering is less computationally intensive than enclosure-based steering.
+
 In order to get to the intersection point p_los, 
 1. manta has to turn its angle as parallel as the straight line segment. It is expressed as self.chi_p.
 1. Then, it has to turn its heading directly to the p_los. The angle is expressed as self.chi_r
+
+For lookahead-based steering, the course angle assignment is separated into two parts
+- <a href="https://www.codecogs.com/eqnedit.php?latex=\chi_d(e)&space;=&space;\chi_p&space;&plus;&space;\chi_r(e)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\chi_d(e)&space;=&space;\chi_p&space;&plus;&space;\chi_r(e)" title="\chi_d(e) = \chi_p + \chi_r(e)" /></a>
