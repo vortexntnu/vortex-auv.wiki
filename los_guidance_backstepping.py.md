@@ -13,5 +13,7 @@ Pose, twist
 geometry_msgs provides messages for common geometric primitives such as points, vectors, and poses. These primitives are designed to provide a common data type and facilitate interoperability throughout the system.
 
 Wrench : This represents force in free space, separated into its linear and angular parts.
+<br/>
 PoseStamped : A Pose with reference coordinate frame and timestamp
+<br/>
 Pose : A representation of pose in free space, composed of position and orientation. 
