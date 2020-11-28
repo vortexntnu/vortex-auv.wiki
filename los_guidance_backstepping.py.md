@@ -40,4 +40,4 @@ register_preempt_callback, start, publish_feedback, set_succeeded, is_preempt_re
 These are all described in 
 https://github.com/strawlab/ros_common/blob/master/actionlib/src/actionlib/action_server.py
 
-~~ cannot find LosPathFollowingAction, LosPathFollowingGoal, LosPathFollowingFeedback ~~
+~~cannot find LosPathFollowingAction, LosPathFollowingGoal, LosPathFollowingFeedback~~
