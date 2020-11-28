@@ -1,3 +1,5 @@
+Jaehyeong Hwang started writing on 28.11.2020
+breaking down the code of los_guidance_backstepping.py
 * * *
 
 
