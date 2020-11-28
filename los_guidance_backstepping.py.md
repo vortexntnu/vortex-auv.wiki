@@ -53,16 +53,15 @@ System inertia matrix M=M_RB+M_A for underwater vehicle follows symmetry conside
 from reference_model.discrete_tustin import ReferenceModel
 > From discrete_tustin.py class ReferenceModel, determines the reference model by using Tustin’s method. Tustin's method was used for transform continuous time system to discrete time system in reference model. I won't go into too much in this theory. But by choosing the damping ratio as 1.0 and natural frequency as 0.1 we can get a critically damped and rapid reference model. By using Matlab, we can get the transfer function as
 >> initializing values
+
 		# update rate
 		self.h = 0.05
 		self.u = 0.0
-
 
 		# current position
 		self.x = 0.0
 		self.y = 0.0
 		self.z = 0.0
-
 
 		# previous waypoint
 		self.x_k = 0.0
@@ -71,18 +70,14 @@ from reference_model.discrete_tustin import ReferenceModel
 		self.x_kp1 = 0.0
 		self.y_kp1 = 0.0
 
-
 		# depth hold depth
 		self.z_d = 0.0
-
 
 		# desired speed
 		self.speed = 0
 
-
 		# sphere of acceptance
 		self.R = 0.5
-
 
 		# look-ahead distance
 		Lpp = 0.7
