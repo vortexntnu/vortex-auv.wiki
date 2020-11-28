@@ -62,15 +62,17 @@ from reference_model.discrete_tustin import ReferenceModel
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 61 ~ line 74</a>
 </div>
+
 updateState 
 > is used in callback function, specified in line 213. It will update position and velocities. 
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 76 ~ line 84</a>
 </div>
+
 setWayPoints 
 > updates next way points. 
-<br/>
+
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 86 ~ line 88</a>
 </div>
