@@ -9,21 +9,17 @@ vortex_msgs.msgs
 
 nav_msgs 
 > defines the common messages used to interact with the navigation stack.
-Odometry 
-> represents an estimate of a position and velocity in free space. 
-Pose
-> A representation of pose in free space, composed of position and orientation. 
-twist
-> expresses velocity in free space broken into its linear and angular parts.
+>> Odometry 
+>>> represents an estimate of a position and velocity in free space. 
 
 geometry_msgs 
 > provides messages for common geometric primitives such as points, vectors, and poses. These primitives are designed to provide a common data type and facilitate interoperability throughout the system.
 >> Wrench
->>>> This represents force in free space, separated into its linear and angular parts.
+<br/> This represents force in free space, separated into its linear and angular parts.
 >> PoseStamped
->>> A Pose with reference coordinate frame and timestamp
+<br/> A Pose with reference coordinate frame and timestamp
 >> Pose
->>> A representation of pose in free space, composed of position and orientation. 
+<br/> A representation of pose in free space, composed of position and orientation. 
 
 tf.transformations.euler_from_quaternion(quaternion, axes='sxyz')
 <br/>
