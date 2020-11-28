@@ -4,13 +4,11 @@
 
 vortex_msgs.msgs
 > contains all custom ROS message types used in all workspaces, 
->> PropulsionCommand
->>> Provides normalized motion command in float64 type and control mode in bool type
+'PropulsionCommand' : Provides normalized motion command in float64 type and control mode in bool type
 
 nav_msgs 
 > defines the common messages used to interact with the navigation stack.
->> Odometry 
->>> represents an estimate of a position and velocity in free space. 
+'Odometry' : represents an estimate of a position and velocity in free space. 
 
 geometry_msgs 
 > provides messages for common geometric primitives such as points, vectors, and poses. These primitives are designed to provide a common data type and facilitate interoperability throughout the system.
