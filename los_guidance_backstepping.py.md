@@ -1,4 +1,5 @@
 Jaehyeong Hwang started writing on 28.11.2020
+<br/>
 breaking down the code of los_guidance_backstepping.py
 * * *
 
@@ -56,45 +57,29 @@ System inertia matrix M=M_RB+M_A for underwater vehicle follows symmetry conside
 `AutopilotPID` : defines basic pid controller 
 
 from reference_model.discrete_tustin import ReferenceModel
-> From discrete_tustin.py class ReferenceModel, determines the reference model by using Tustin’s method. Tustin's method was used for transform continuous time system to discrete time system in reference model. I won't go into too much in this theory. But by choosing the damping ratio as 1.0 and natural frequency as 0.1 we can get a critically damped and rapid reference model. By using Matlab, we can get the transfer function as
->> initializing values
-
-		# update rate
-		self.h = 0.05
-		self.u = 0.0
-
-		# current position
-		self.x = 0.0
-		self.y = 0.0
-		self.z = 0.0
-
-		# previous waypoint
-		self.x_k = 0.0
-		self.y_k = 0.0
-
-		# next waypoint
-		self.x_kp1 = 0.0
-		self.y_kp1 = 0.0
-
-		# depth hold depth
-		self.z_d = 0.0
-
-		# desired speed
-		self.speed = 0
-
-		# sphere of acceptance
-		self.R = 0.5
-
-		# look-ahead distance
-		Lpp = 0.7
-		self.delta = 1.0*Lpp
+> From discrete_tustin.py class ReferenceModel, determines the reference model by using Tustin’s method. Tustin's method was used for transform continuous time system to discrete time system in reference model. I won't go into too much in this theory. But by choosing the damping ratio as 1.0 and natural frequency as 0.1 we can get a critically damped and rapid reference model. By using Matlab, we can get the transfer function.
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 61 ~ line 74</a>
 </div>
-updateState function is used in callback function, specified in line 213. 
-It will update position and velocities. 
-<br/>
+updateState 
+> is used in callback function, specified in line 213. It will update position and velocities. 
+
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 76 ~ line 84</a>
+</div>
+setWayPoints 
+> updates next way points. 
+<br/>
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 86 ~ line 88</a>
+</div>
+Distance calculates distance between current position and the next waypoint.
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 90 ~ line 92</a>
+</div>
+sphereofAcceptance suggests condition of the distance that is allowable.
+
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 93 ~ line 109</a>
 </div>
