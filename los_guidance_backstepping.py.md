@@ -66,6 +66,7 @@ from reference_model.discrete_tustin import ReferenceModel
 		# previous waypoint
 		self.x_k = 0.0
 		self.y_k = 0.0
+
 		# next waypoint
 		self.x_kp1 = 0.0
 		self.y_kp1 = 0.0
@@ -82,3 +83,13 @@ from reference_model.discrete_tustin import ReferenceModel
 		# look-ahead distance
 		Lpp = 0.7
 		self.delta = 1.0*Lpp
+
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 61 ~ line 74</a>
+</div>
+updateState function is used in callback function, specified in line 213. 
+It will update position and velocities. 
+<br/>
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 76 ~ line 84</a>
+</div>
