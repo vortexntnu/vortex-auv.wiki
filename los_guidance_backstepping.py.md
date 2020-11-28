@@ -21,8 +21,23 @@ geometry_msgs
 
 
 tf.transformations.euler_from_quaternion(quaternion, axes='sxyz')
-<br/>
-Return Euler angles from quaternion for specified axis sequence.
+> Return Euler angles from quaternion for specified axis sequence.
+
 tf.transformations.quaternion_from_euler(ai, aj, ak, axes='sxyz')
-<br/>
-Return quaternion from Euler angles and axis sequence.
+> Return quaternion from Euler angles and axis sequence.
+
+Dynamic_reconfigure
+> purposes on providing a standard way to expose a subset of a node's parameters to external reconfiguration
+
+from los_guidance.cfg import AutopilotConfig
+> Describes parameters such as look-ahead distance, proportional gain, integrarl gain, derivative gain,saturation
+
+actionlib
+> actionlib stack provides a standardized interface for interfacing with preemptable tasks.
+For example, moving the base to a target location.
+actionlib will import class SimpmleActionServer, functions register_goal_callback, 
+register_preempt_callback, start, publish_feedback, set_succeeded, is_preempt_requested, set_preempted, accept_new_goal
+These are all described in 
+https://github.com/strawlab/ros_common/blob/master/actionlib/src/actionlib/action_server.py
+
+~~ cannot find LosPathFollowingAction, LosPathFollowingGoal, LosPathFollowingFeedback ~~
