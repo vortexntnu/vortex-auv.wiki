@@ -102,6 +102,10 @@ quat2euler
 > Describes transformation from quaternion to euler angle.
 Euler_from_quaternion From tf.transformations, euler angle yaw can be calculated.
 
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 121 ~ line 150</a>
+</div>
+
 lookaheadBasedSteering
 > lookahead-based steering is less computationally intensive than enclosure-based steering.
 
