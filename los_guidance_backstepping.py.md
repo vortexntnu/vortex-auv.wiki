@@ -4,35 +4,27 @@
 
 vortex_msgs.msgs
 > contains all custom ROS message types used in all workspaces, 
-<div class="text-red">
-  <a href="#" class="text-inherit">Line 28 </a>
-</div>
+
 <span style="color:red">propulsionCommand.msg</span>
 > Provides normalized motion command in float64 type and control mode in bool type
 
 nav_msgs 
-<br/>
-defines the common messages used to interact with the navigation stack.
+> defines the common messages used to interact with the navigation stack.
 Odometry 
-<br/>
-represents an estimate of a position and velocity in free space. 
-Pose, twist
+> represents an estimate of a position and velocity in free space. 
+Pose
+> A representation of pose in free space, composed of position and orientation. 
+twist
+> expresses velocity in free space broken into its linear and angular parts.
 
 geometry_msgs 
-<br/>
-provides messages for common geometric primitives such as points, vectors, and poses. These primitives are designed to provide a common data type and facilitate interoperability throughout the system.
-
-Wrench
-<br/>
-This represents force in free space, separated into its linear and angular parts.
-
-PoseStamped
-<br/>
-A Pose with reference coordinate frame and timestamp
-
-Pose
-<br/>
-A representation of pose in free space, composed of position and orientation. 
+> provides messages for common geometric primitives such as points, vectors, and poses. These primitives are designed to provide a common data type and facilitate interoperability throughout the system.
+>> Wrench
+>>>> This represents force in free space, separated into its linear and angular parts.
+>> PoseStamped
+>>> A Pose with reference coordinate frame and timestamp
+>> Pose
+>>> A representation of pose in free space, composed of position and orientation. 
 
 tf.transformations.euler_from_quaternion(quaternion, axes='sxyz')
 <br/>
