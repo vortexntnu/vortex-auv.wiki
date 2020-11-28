@@ -76,12 +76,34 @@ setWayPoints
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 86 ~ line 88</a>
 </div>
-Distance calculates distance between current position and the next waypoint.
+
+Distance 
+> calculates distance between current position and the next waypoint.
+
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 90 ~ line 92</a>
 </div>
-sphereofAcceptance suggests condition of the distance that is allowable.
+
+sphereofAcceptance
+> suggests condition of the distance that is allowable.
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 93 ~ line 109</a>
 </div>
+
+getEpsilonVector 
+> resulted epsilon vector is the coordinates of the AUV in the path-fixd reference frame for a straight line going from the reference point to target position the path-tangential angle alpha is used for rotation matrix. transpose matrix of Rotation matrix is denoted as R_T and is used to calculate epsilon vector.
+
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 113 ~ line 117</a>
+</div>
+
+quat2euler
+> Describes transformation from quaternion to euler angle.
+Euler_from_quaternion From tf.transformations, euler angle yaw can be calculated.
+
+lookaheadBasedSteering
+> lookahead-based steering is less computationally intensive than enclosure-based steering.
+In order to get to the intersection point p_los, 
+1. manta has to turn its angle as parallel as the straight line segment. It is expressed as self.chi_p.
+1. Then, it has to turn its heading directly to the p_los. The angle is expressed as self.chi_r
