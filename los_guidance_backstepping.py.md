@@ -4,7 +4,9 @@
 
 vortex_msgs.msgs
 > contains all custom ROS message types used in all workspaces, 
-
+<div class="text-red">
+  <a href="#" class="text-inherit">Line 28 </a>
+</div>
 <span style="color:red">propulsionCommand.msg</span>
 > Provides normalized motion command in float64 type and control mode in bool type
 
