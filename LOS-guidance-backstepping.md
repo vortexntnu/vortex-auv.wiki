@@ -228,6 +228,7 @@ Control force tau will be calculated by regulate function. regulate function is 
 P = 25.0, I = 0.024, D = 3.5, Sat = 5.0 were used for pid controller.
 
 ![image](https://user-images.githubusercontent.com/71170784/100687185-1bca3800-3380-11eb-904a-17fb535aea7a.png)
+
 Wrench() represents force separated into linear and angular, force and torque.
 Thrust force in x direction is first row of tau_d.
 Likewise thrust force in y and z direction are assigned by second row of tau_d and tau_depth_hold each. Third row of tau_d is assigned to torque in z direction.
