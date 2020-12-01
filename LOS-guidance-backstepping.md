@@ -192,6 +192,7 @@ Desired velocity u_d and yaw rate r_d are assigned to estimated velocity by usin
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 256</a>
 </div>
+
 ![tau](https://user-images.githubusercontent.com/71170784/100686528-cd686980-337e-11eb-910c-a5c33eb84623.png)
 
 The desired tau is set like this. Which makes the Lyapunov function less than 0,which eventually makes the system UGAS(Uniformly Globally Asymtotically Stable). 
