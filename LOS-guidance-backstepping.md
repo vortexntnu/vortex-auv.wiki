@@ -127,7 +127,7 @@ So the desired heading self.chi_d is calculated from the sum of path-tangential 
   <a href="#" class="text-inherit">Module explanations line 152</a>
 </div>
 
-~~feedback, _result cannot find the source~~
+~~_feedback, _result cannot find the source~~
 
 <br/>
 <div class="text-blue">
@@ -192,6 +192,7 @@ Desired velocity u_d and yaw rate r_d are assigned to estimated velocity by usin
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 256</a>
 </div>
+
 `tau_d = self.autopilot.backstepping.controlLaw(self.los.u, self.los.u_dot, u_d, u_d_dot, self.los.v, self.psi, psi_d, self.los.r, r_d, r_d_dot)`
 
 ![tau](https://user-images.githubusercontent.com/71170784/100686528-cd686980-337e-11eb-910c-a5c33eb84623.png)
