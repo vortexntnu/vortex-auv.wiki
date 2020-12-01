@@ -8,17 +8,17 @@ breaking down the code of los_guidance_backstepping.py
   <a href="#" class="text-inherit">Module explanations line 9 ~ line 24</a>
 </div>
 
-vortex_msgs.msgs
+`vortex_msgs.msgs`
 > contains all custom ROS message types used in all workspaces
 
 `PropulsionCommand` : Provides normalized motion command in float64 type and control mode in bool type
 
-nav_msgs 
+`nav_msgs`
 > defines the common messages used to interact with the navigation stack.
 
 `Odometry` : represents an estimate of a position and velocity in free space. 
 
-geometry_msgs 
+`geometry_msgs`
 > provides messages for common geometric primitives such as points, vectors, and poses. These primitives are designed to provide a common data type and facilitate interoperability throughout the system.
 
 `Wrench` : This represents force in free space, separated into its linear and angular parts. <br/>
@@ -26,19 +26,19 @@ geometry_msgs
 `Pose` : A representation of pose in free space, composed of position and orientation. 
 
 
-tf.transformations.euler_from_quaternion(quaternion, axes='sxyz')
+`tf.transformations.euler_from_quaternion(quaternion, axes='sxyz')`
 > Return Euler angles from quaternion for specified axis sequence.
 
-tf.transformations.quaternion_from_euler(ai, aj, ak, axes='sxyz')
+`tf.transformations.quaternion_from_euler(ai, aj, ak, axes='sxyz')`
 > Return quaternion from Euler angles and axis sequence.
 
-Dynamic_reconfigure
+`Dynamic_reconfigure`
 > purposes on providing a standard way to expose a subset of a node's parameters to external reconfiguration
 
-from los_guidance.cfg import AutopilotConfig
+`from los_guidance.cfg import AutopilotConfig`
 > Describes parameters such as look-ahead distance, proportional gain, integrarl gain, derivative gain,saturation
 
-actionlib
+`actionlib`
 > actionlib stack provides a standardized interface for interfacing with preemptable tasks.
 For example, moving the base to a target location.
 actionlib will import class SimpmleActionServer, functions register_goal_callback, 
@@ -48,7 +48,7 @@ https://github.com/strawlab/ros_common/blob/master/actionlib/src/actionlib/actio
 
 ~~cannot find LosPathFollowingAction, LosPathFollowingGoal, LosPathFollowingFeedback~~
 
-AutopilotBackstepping
+`AutopilotBackstepping`
 > This refers to BacksteppingDesign in the file backstepping_control.py, which defines acceleration proportional values and velocity proportional values that should be used in mass matrix M.class AutopilotBackstepping updates gains for the system inertia matrix M.
 System inertia matrix M=M_RB+M_A for underwater vehicle follows symmetry considerations 
 >>
@@ -56,49 +56,49 @@ System inertia matrix M=M_RB+M_A for underwater vehicle follows symmetry conside
 
 `AutopilotPID` : defines basic pid controller 
 
-from reference_model.discrete_tustin import ReferenceModel
+`from reference_model.discrete_tustin import ReferenceModel`
 > From discrete_tustin.py class ReferenceModel, determines the reference model by using Tustin’s method. Tustin's method was used for transform continuous time system to discrete time system in reference model. I won't go into too much in this theory. But by choosing the damping ratio as 1.0 and natural frequency as 0.1 we can get a critically damped and rapid reference model. By using Matlab, we can get the transfer function.
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 61 ~ line 74</a>
 </div>
 
-updateState 
+`updateState`
 > is used in callback function, specified in line 213. It will update position and velocities. 
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 76 ~ line 84</a>
 </div>
 
-setWayPoints 
+`setWayPoints`
 > updates next way points. 
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 86 ~ line 88</a>
 </div>
 
-Distance 
+`Distance`
 > calculates distance between current position and the next waypoint.
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 90 ~ line 92</a>
 </div>
 
-sphereofAcceptance
+`sphereofAcceptance`
 > suggests condition of the distance that is allowable.
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 93 ~ line 109</a>
 </div>
 
-getEpsilonVector 
+`getEpsilonVector`
 > resulted epsilon vector is the coordinates of the AUV in the path-fixd reference frame for a straight line going from the reference point to target position the path-tangential angle alpha is used for rotation matrix. transpose matrix of Rotation matrix is denoted as R_T and is used to calculate epsilon vector.
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 113 ~ line 117</a>
 </div>
 
-quat2euler
+`quat2euler`
 > Describes transformation from quaternion to euler angle.
 Euler_from_quaternion From tf.transformations, euler angle yaw can be calculated.
 
@@ -106,7 +106,7 @@ Euler_from_quaternion From tf.transformations, euler angle yaw can be calculated
   <a href="#" class="text-inherit">Module explanations line 121 ~ line 150</a>
 </div>
 
-lookaheadBasedSteering
+`lookaheadBasedSteering`
 > lookahead-based steering is less computationally intensive than enclosure-based steering.
 
 In order to get to the intersection point p_los, 
@@ -131,10 +131,10 @@ So the desired heading self.chi_d is calculated from the sum of path-tangential 
   <a href="#" class="text-inherit">Module explanations line 158 ~ line 184</a>
 </div>
 
-rospy.init_node('los_path_following')
+`rospy.init_node('los_path_following')`
 > Initializes ROS node by specifying name of the node as los_path_following. 
 
-self.sub = rospy.Subscriber('/odometry/filtered',Odometry, self.callback, queue_size=1)
+`self.sub = rospy.Subscriber('/odometry/filtered',Odometry, self.callback, queue_size=1)`
 > ‘/odometry/filtered’ signifies the topic name, we are going to subscribe this topic.
 Odometry topic is going to be used for this. 
 Queue_size is the size of outgoing message queue used for asynchronous publishing. A good queue size is different depending on variables. Briefly speaking, bigger queue size will only use more memory 
