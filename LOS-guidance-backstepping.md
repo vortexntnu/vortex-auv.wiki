@@ -201,3 +201,10 @@ The desired tau is set like this. Which makes the Lyapunov function less than 0,
 <br/>
 autopilot is AutopilotBackstepping class in autopilot.py file, which looks like this.
 
+![image](https://user-images.githubusercontent.com/71170784/100686694-26380200-337f-11eb-9150-42fae612710b.png)
+
+Inside AutopilotBackstepping class, it uses BacksteppingControl class which is described in the file backstepping_control.py
+And the control law function returns tau, 
+
+![image](https://user-images.githubusercontent.com/71170784/100686782-51225600-337f-11eb-89c1-b09aee70ba9c.png)
+
