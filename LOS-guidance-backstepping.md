@@ -126,7 +126,9 @@ So the desired heading self.chi_d is calculated from the sum of path-tangential 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 152</a>
 </div>
+
 ~~feedback, _result cannot find the source~~
+
 <br/>
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 158 ~ line 184</a>
