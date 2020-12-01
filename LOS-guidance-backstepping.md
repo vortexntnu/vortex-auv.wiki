@@ -146,7 +146,10 @@ Queue_size is the size of outgoing message queue used for asynchronous publishin
 `self.pub_desired = rospy.Publisher('/manta/los_desired', Odometry, queue_size=1)`
 > As same as the code in line 164, this node is publishing to the /manta/los_desired , using Odometry message type with queue size 1
 
-line 168 ~ line 171 assigns requisite classes.
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 168 ~ line 171</a>
+</div>
+assigns requisite classes.
 
 * * *
 <div class="text-blue">
