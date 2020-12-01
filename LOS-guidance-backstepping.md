@@ -25,10 +25,6 @@ breaking down the code of los_guidance_backstepping.py
 `PoseStamped` : A Pose with reference coordinate frame and timestamp. <br/>
 `Pose` : A representation of pose in free space, composed of position and orientation. 
 
-MARTE
-> MARTE
->> MARTE
-
 `tf.transformations.euler_from_quaternion(quaternion, axes='sxyz')`
 > Return Euler angles from quaternion for specified axis sequence.
 
