@@ -152,7 +152,9 @@ line 168 ~ line 171 assigns requisite classes.
   <a href="#" class="text-inherit">Module explanations line 174 ~ line 184</a>
 </div>
 unclear
+
 * * *
+
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 189 ~ line 193</a>
 </div>
@@ -161,6 +163,16 @@ Geometric task should be satisfied. It is to force the system output to converge
 IN order to reference model work, we have to put heading angle as continuous. However arctangent function, which was used to obtain heading angle is discontinuous at -pi and pi. So before being input to reference model, \psi_ref is being wrapped. From line 197 to 198 Tustin method which was also used in pd_quaternion controller, is being used to calculate desired heading. Result of reference model \psi-d then will be un-wrapped from line 200 to 210.
 
 ![tustin](https://user-images.githubusercontent.com/71170784/100685938-96de1f00-337d-11eb-9644-00f708963349.png)
+
+'def callback(self, msg):'
+> After updating current position, velocities, and goal.
+Position was updated by quat2euler function described in line from 113 to 119
+Velocities was updated by updateState function described in line from 61 to 74
+Goal was updated by lookaheadBasedSteering function described in line from 121 to 150.
+As written in the description from line 230 to 233, assuring wrapping by executing fixHeadingWrapping function
+Desired speed u_d, desired acceleration, u_d_dot
+Desired heading psi_d, desired yaw rate r_d, rate of desired yaw rate r_d_dot are assigned by the result of reference model.
+
 
 
 will write more..
