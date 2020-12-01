@@ -208,3 +208,28 @@ And the control law function returns tau,
 
 ![image](https://user-images.githubusercontent.com/71170784/100686782-51225600-337f-11eb-89c1-b09aee70ba9c.png)
 
+Which is the result of Lyapunov’s Indirect method to decide whether the system is stable or not.
+
+![image](https://user-images.githubusercontent.com/71170784/100686858-7b741380-337f-11eb-8545-6ad38903e2df.png)
+
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 257</a>
+</div>
+PID is autopilot.py and depthController function look like this in the file.
+
+
+![image](https://user-images.githubusercontent.com/71170784/100686946-a3fc0d80-337f-11eb-8c0a-861c7eae8c7f.png)
+
+Error e is derived by the difference between desired depth and current depth.
+Control force tau will be calculated by regulate function. regulate function is originated from PIDregulator  class in PIDregulator.py
+
+![image](https://user-images.githubusercontent.com/71170784/100687079-ea516c80-337f-11eb-8055-88e0fffd6b98.png)
+
+P = 25.0, I = 0.024, D = 3.5, Sat = 5.0 were used for pid controller.
+
+![image](https://user-images.githubusercontent.com/71170784/100687185-1bca3800-3380-11eb-904a-17fb535aea7a.png)
+Wrench() represents force separated into linear and angular, force and torque.
+Thrust force in x direction is first row of tau_d.
+Likewise thrust force in y and z direction are assigned by second row of tau_d and tau_depth_hold each. Third row of tau_d is assigned to torque in z direction.
+Thrust_msg is published to /manta/thruster_manager/input topic, that we described in line 164
+
