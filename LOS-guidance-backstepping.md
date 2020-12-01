@@ -145,11 +145,23 @@ self.pub_thrust = rospy.Publisher('/manta/thruster_manager/input', Wrench, queue
 self.pub_desired = rospy.Publisher('/manta/los_desired', Odometry, queue_size=1)
 > As same as the code in line 164, this node is publishing to the /manta/los_desired , using Odometry message type with queue size 1
 
+line 168 ~ line 171 assigns requisite classes.
 
-* * * self.los
- = LOS()
-			self.PID = AutopilotPID()
-			self.autopilot = AutopilotBackstepping()
-			self.reference_model = ReferenceModel(np.array((0, 0)), self.los.h)
+* * *
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 174 ~ line 184</a>
+</div>
+unclear
+
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 189 ~ line 193</a>
+</div>
+Geometric task should be satisfied. It is to force the system output to converge to a desired path parametrized by a continuous scalar variable
+
+IN order to reference model work, we have to put heading angle as continuous. However arctangent function, which was used to obtain heading angle is discontinuous at -pi and pi. So before being input to reference model, \psi_ref is being wrapped. From line 197 to 198 Tustin method which was also used in pd_quaternion controller, is being used to calculate desired heading. Result of reference model \psi-d then will be un-wrapped from line 200 to 210.
+
+
+* * *
+
 
 will write more..
