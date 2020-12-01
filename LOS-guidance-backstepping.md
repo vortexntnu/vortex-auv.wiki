@@ -186,6 +186,16 @@ Desired velocity u_d and yaw rate r_d are assigned to estimated velocity by usin
 `tau_d = self.autopilot.backstepping.controlLaw(self.los.u, self.los.u_dot, u_d, u_d_dot, self.los.v, self.psi, psi_d, self.los.r, r_d, r_d_dot)`
 
 ![image](https://user-images.githubusercontent.com/71170784/100686341-69de3c00-337e-11eb-95f3-7d758c086b22.png)
+![image](https://user-images.githubusercontent.com/71170784/100686373-79f61b80-337e-11eb-9848-adf184dcca9e.png)
 
 
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 256</a>
+</div>
+![image](https://user-images.githubusercontent.com/71170784/100686409-89756480-337e-11eb-9981-b74aa68101a6.png)
+
+The desired tau is set like this. Which makes the Lyapunov function less than 0,which eventually makes the system UGAS(Uniformly Globally Asymtotically Stable). 
+
+* Code break : 
+autopilot is AutopilotBackstepping class in autopilot.py file, which looks like this.
 
