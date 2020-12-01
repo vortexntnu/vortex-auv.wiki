@@ -139,10 +139,10 @@ self.sub = rospy.Subscriber('/odometry/filtered',Odometry, self.callback, queue_
 Odometry topic is going to be used for this. 
 Queue_size is the size of outgoing message queue used for asynchronous publishing. A good queue size is different depending on variables. Briefly speaking, bigger queue size will only use more memory 
 
-self.pub_thrust = rospy.Publisher('/manta/thruster_manager/input', Wrench, queue_size=1)
+`self.pub_thrust = rospy.Publisher('/manta/thruster_manager/input', Wrench, queue_size=1)`
 > Node is publishing to the /manta/thruster_manager/input, using the message type Wrench, with queue size 1.
 
-self.pub_desired = rospy.Publisher('/manta/los_desired', Odometry, queue_size=1)
+`self.pub_desired = rospy.Publisher('/manta/los_desired', Odometry, queue_size=1)`
 > As same as the code in line 164, this node is publishing to the /manta/los_desired , using Odometry message type with queue size 1
 
 line 168 ~ line 171 assigns requisite classes.
@@ -164,7 +164,7 @@ IN order to reference model work, we have to put heading angle as continuous. Ho
 
 ![tustin](https://user-images.githubusercontent.com/71170784/100685938-96de1f00-337d-11eb-9644-00f708963349.png)
 
-'def callback(self, msg):'
+`def callback(self, msg):`
 > After updating current position, velocities, and goal.
 Position was updated by quat2euler function described in line from 113 to 119
 Velocities was updated by updateState function described in line from 61 to 74
@@ -173,6 +173,19 @@ As written in the description from line 230 to 233, assuring wrapping by executi
 Desired speed u_d, desired acceleration, u_d_dot
 Desired heading psi_d, desired yaw rate r_d, rate of desired yaw rate r_d_dot are assigned by the result of reference model.
 
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 243 ~ line 253</a>
+</div>
+By using Odometry.msg included in nav_msgs of ROS, we can estimate position and velocity.
+Quaternion converted from euler angles are assigned to estimated position.
+Desired velocity u_d and yaw rate r_d are assigned to estimated velocity by using Twist(TwistwithCovariance message)
+
+`self.pub_desired.publish(los_msg)`
+> los_msg is published to /manta/los_desired topic, that we described in line 165
+
+`tau_d = self.autopilot.backstepping.controlLaw(self.los.u, self.los.u_dot, u_d, u_d_dot, self.los.v, self.psi, psi_d, self.los.r, r_d, r_d_dot)`
+
+![image](https://user-images.githubusercontent.com/71170784/100686341-69de3c00-337e-11eb-95f3-7d758c086b22.png)
 
 
-will write more..
+
