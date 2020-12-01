@@ -121,7 +121,6 @@ which is a path-tangential angle, while,
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\chi_r(e)&space;:=&space;arctan(\frac{-e}{\Delta})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\chi_r(e)&space;:=&space;arctan(\frac{-e}{\Delta})" title="\chi_r(e) := arctan(\frac{-e}{\Delta})" /></a>
 
-<br/>
 So the desired heading self.chi_d is calculated from the sum of path-tangential angle and velocity-path relative angle.
 
 <div class="text-blue">
