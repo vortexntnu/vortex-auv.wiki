@@ -122,5 +122,10 @@ which is a path-tangential angle, while, <a href="https://www.codecogs.com/eqned
 <br/>
 So the desired heading self.chi_d is calculated from the sum of path-tangential angle and velocity-path relative angle.
 
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 152</a>
+</div>
+_feedback, _result : cannot find the source
+
 * * * 
 will write more..
