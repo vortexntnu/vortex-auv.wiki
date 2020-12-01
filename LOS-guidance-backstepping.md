@@ -117,7 +117,9 @@ For lookahead-based steering, the course angle assignment is separated into two 
 - <a href="https://www.codecogs.com/eqnedit.php?latex=\chi_d(e)&space;=&space;\chi_p&space;&plus;&space;\chi_r(e)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\chi_d(e)&space;=&space;\chi_p&space;&plus;&space;\chi_r(e)" title="\chi_d(e) = \chi_p + \chi_r(e)" /></a>
 - <a href="https://www.codecogs.com/eqnedit.php?latex=\chi_p&space;=&space;\alpha_k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\chi_p&space;=&space;\alpha_k" title="\chi_p = \alpha_k" /></a>
 
-which is a path-tangential angle, while, <a href="https://www.codecogs.com/eqnedit.php?latex=\chi_r(e)&space;:=&space;arctan(\frac{-e}{\Delta})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\chi_r(e)&space;:=&space;arctan(\frac{-e}{\Delta})" title="\chi_r(e) := arctan(\frac{-e}{\Delta})" /></a>
+which is a path-tangential angle, while,
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\chi_r(e)&space;:=&space;arctan(\frac{-e}{\Delta})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\chi_r(e)&space;:=&space;arctan(\frac{-e}{\Delta})" title="\chi_r(e) := arctan(\frac{-e}{\Delta})" /></a>
 
 <br/>
 So the desired heading self.chi_d is calculated from the sum of path-tangential angle and velocity-path relative angle.
