@@ -125,7 +125,31 @@ So the desired heading self.chi_d is calculated from the sum of path-tangential 
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 152</a>
 </div>
-_feedback, _result : cannot find the source
+~~_feedback, _result : cannot find the source~~
 
-* * * 
+<div class="text-blue">
+  <a href="#" class="text-inherit">Module explanations line 158 ~ line 184</a>
+</div>
+
+rospy.init_node('los_path_following')
+> Initializes ROS node by specifying name of the node as los_path_following. 
+
+self.sub = rospy.Subscriber('/odometry/filtered',Odometry, self.callback, queue_size=1)
+> ‘/odometry/filtered’ signifies the topic name, we are going to subscribe this topic.
+Odometry topic is going to be used for this. 
+Queue_size is the size of outgoing message queue used for asynchronous publishing. A good queue size is different depending on variables. Briefly speaking, bigger queue size will only use more memory 
+
+self.pub_thrust = rospy.Publisher('/manta/thruster_manager/input', Wrench, queue_size=1)
+> Node is publishing to the /manta/thruster_manager/input, using the message type Wrench, with queue size 1.
+
+self.pub_desired = rospy.Publisher('/manta/los_desired', Odometry, queue_size=1)
+> As same as the code in line 164, this node is publishing to the /manta/los_desired , using Odometry message type with queue size 1
+
+
+* * * self.los
+ = LOS()
+			self.PID = AutopilotPID()
+			self.autopilot = AutopilotBackstepping()
+			self.reference_model = ReferenceModel(np.array((0, 0)), self.los.h)
+
 will write more..
