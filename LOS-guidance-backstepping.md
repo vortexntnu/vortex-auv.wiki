@@ -152,7 +152,7 @@ line 168 ~ line 171 assigns requisite classes.
   <a href="#" class="text-inherit">Module explanations line 174 ~ line 184</a>
 </div>
 unclear
-
+* * *
 <div class="text-blue">
   <a href="#" class="text-inherit">Module explanations line 189 ~ line 193</a>
 </div>
@@ -160,8 +160,7 @@ Geometric task should be satisfied. It is to force the system output to converge
 
 IN order to reference model work, we have to put heading angle as continuous. However arctangent function, which was used to obtain heading angle is discontinuous at -pi and pi. So before being input to reference model, \psi_ref is being wrapped. From line 197 to 198 Tustin method which was also used in pd_quaternion controller, is being used to calculate desired heading. Result of reference model \psi-d then will be un-wrapped from line 200 to 210.
 
-
-* * *
+![tustin](https://user-images.githubusercontent.com/71170784/100685938-96de1f00-337d-11eb-9644-00f708963349.png)
 
 
 will write more..
