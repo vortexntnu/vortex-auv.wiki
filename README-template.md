@@ -9,7 +9,8 @@ Description of what this package is, does, and why it is needed.
 
 ## Inputs and outputs
 
-List of topics/actions/services this package provides or uses. This list should also include the respective message types.
+List of topics/actions/services this package provides or uses. 
+This list should also include the respective message types.
 
 ## Setup instructions
 
