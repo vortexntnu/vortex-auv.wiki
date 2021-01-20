@@ -7,8 +7,8 @@ Development Guidelines
 - [C++](Cpp)
 
 User Manual
-- [[Placeholder 1.1]]
-    - [[Placeholder 1.1.1]]
+- [[1.1 Gladlaks]]
+    - [[1.1.1 Connecting to Gladlaks]]
 
 
 Documentation
