@@ -3,6 +3,7 @@
 
 Development Guidelines
 - [[GitHub]]
+- [[README template]]
 - [[Python]]
 - [C++](Cpp)
 
