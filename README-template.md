@@ -1,4 +1,3 @@
-## README template
 
 Every package should contain a readme. The content of the readme should follow, but is not limited to, the following template:
 
