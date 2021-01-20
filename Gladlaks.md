@@ -1,1 +1,0 @@
-This module should contain everything you need to know about how to set up and run gladlaks.
