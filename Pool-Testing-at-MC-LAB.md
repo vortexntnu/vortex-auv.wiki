@@ -23,7 +23,7 @@ with six Qualisys 7+ Underwater cameras. An additional three Qualisys 7+ cameras
 The PC that is used for QTM underwater is labelled QTM UNDER WATER. Log in with the given credentials. To initialize QTM, follow the Marine cybernetics laboratory handbook **Link needed** or the QTM user guide.
 
 
-#### Calibration
+### Calibration
 Before the system can be used, it needs to be calibrated. [The Qualisys start guide](http://content.qualisys.com/2017/03/Getting-started.pdf) provides a detailed description of how to do this. The TLDR is
 
 1. Acquire the L-shape and the calibration wand.
@@ -34,7 +34,19 @@ that is to be used for testing.
 5. Once the calibration sequence is finished, the QTM software will tell you if it was successful or not. A successful calibration should be valid for a full day of testing.
 
 NOTE: If you are seeing large, intense markers, it may actually be the other cameras. To filter these out, define the marker size range in Advanced > Marker limits > Default settings: no > Marker size. The range [256, 4096] seems to work fine.
-#### Troubleshooting
+
+### Positioning
+
+To position your object in the water, four reflectors in different heights must be placed on your object.
+The smaller reflectors have proven to give better results for underwater positioning, as they require lower exposure time.
+**This is especially important when using an object that has reflective parts, such as aluminium surfaces!!**
+
+Exposure time should be set to 200 microseconds, and Marker% at 60.
+* If you struggle to find the markers, lower the Marker% or increase the exposure.
+* If you are letting in too much light to the sensors, lower the exposure.
+* If you are capturing too much external noise, increase the Marker% or lower the exposure.
+
+### Troubleshooting
 
 ##### Error(s) when waiting for realtime frame.
 Try resetting the camera system with the switch located at the other end of the pool (as seen from the command center).
@@ -53,14 +65,3 @@ Try resetting the camera system with the switch located at the other end of the 
 3. Turn off all light sources in and around the pool area.
 4. Make sure to use the small markers, as the large ones will reflect less than the frame itself..
 5. You may also want to define the marker size range in Advanced > Marker limits > Marker size
-
-#### Positioning
-
-To position your object in the water, four reflectors in different heights must be placed on your object.
-The smaller reflectors have proven to give better results for underwater positioning, as they require lower exposure time.
-**This is especially important when using an object that has reflective parts, such as aluminium surfaces!!**
-
-Exposure time should be set to 200 microseconds, and Marker% at 60.
-* If you struggle to find the markers, lower the Marker% or increase the exposure.
-* If you are letting in too much light to the sensors, lower the exposure.
-* If you are capturing too much external noise, increase the Marker% or lower the exposure.
