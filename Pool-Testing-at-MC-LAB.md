@@ -38,7 +38,7 @@ that is to be used for testing.
 NOTE: If you are seeing large, intense markers, it may actually be the other cameras. To filter these out, define the marker size range in Advanced > Marker limits > Default settings: no > Marker size. The range [256, 4096] seems to work fine.
 #### Troubleshooting
 
-#### Error(s) when waiting for realtime frame.
+##### Error(s) when waiting for realtime frame.
 Try resetting the camera system with the switch located at the other end of the pool (as seen from the command center).
 
 ##### Failed: Too little data
