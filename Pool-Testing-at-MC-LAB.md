@@ -15,8 +15,7 @@ For using the basin you also need access to the room. This can be arranged for 5
 
 # Qualisys ground truth camera system
 
-## QTM 
-To accurately position the AUV, the Qualisys Track Manager software is used. 
+To accurately position the AUV, the Qualisys Track Manager (QTM) software is used. 
 This is a camera-reflector positioning system located at the MCLab. See 
 [their user manual](http://content.qualisys.com/2017/03/Getting-started.pdf) for more info.
 
