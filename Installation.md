@@ -1,3 +1,5 @@
+# Vortex-AUV installation
+
 ## Prerequisites
 
 * Ubuntu 18
@@ -80,3 +82,29 @@ Explanations for the dependencies:
 	 cd ~/vortex_ws/
 	 catkin build vortex_msgs
 	 catkin build
+
+# Vortex-Simulator installation
+
+## Prerequisites
+
+* Ubuntu 18
+* ROS melodic
+* Vortex-AUV must be installed
+
+## Installation
+
+1. Enter the folder where you want to clone the repository:
+	```bash
+	cd vortex_ws/src
+	```
+
+2. Clone the repository: 
+	```bash
+	git clone https://github.com/vortexntnu/vortex-simulator.git
+	```
+
+3. Compile the code by running "catkin build" inside the workspace:
+	```bash
+	cd ~/vortex_ws/
+	catkin build
+	```
