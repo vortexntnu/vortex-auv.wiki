@@ -8,7 +8,7 @@ Development Guidelines
 - [C++](Cpp)
 
 User Manual
-- [[Installation]]
+- [[Vortex-AUV installation]]
 - [[1.1 Gladlaks]]
     - [[1.1.2 Gladlaks driver setup]]
     - [[1.1.1 Connecting to Gladlaks]]
