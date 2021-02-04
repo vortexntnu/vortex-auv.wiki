@@ -16,6 +16,7 @@ User Manual
 
 
 Documentation
+- [[Software architecture]]
 - [[AUV setup]]
 - [[Manipulators]]
 - [[Mission]]
