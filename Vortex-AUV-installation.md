@@ -1,66 +1,62 @@
-# Vortex AUV Installation
-
 ## Prerequisites
 
 * Ubuntu 18
 * ROS melodic for ubuntu (Follow the official [installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu))
 
 
-## Step 1: Install the necessary dependencies to interface with drivers, Gazebo etc.
+## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
 
 Quick command for installing all dependencies:  
 ```
-sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs 
+sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python-catkin-tools
 ```
 
-Explainations for the dependencies: 
+Explanations for the dependencies: 
 
-1. Install the protobuf library, which is used as interface to Gazebo.:
+1. Install the protobuf library, which is used as interface to Gazebo:
 	```bash
-	 sudo apt-get install protobuf-compiler
+	 sudo apt install protobuf-compiler
 
 2. Install rosbridge-server to interface with sensor and actuator drivers on the physical Manta.
 	```bash
-	 sudo apt-get install ros-melodic-rosbridge-server
+	 sudo apt install ros-melodic-rosbridge-server
   
 3. Install tf. tf is a package that lets the user keep track of multiple coordinate frames over time:
 	```bash
-	 sudo apt-get install ros-melodic-message-to-tf
+	 sudo apt install ros-melodic-message-to-tf
 
 4. Install tf. tf is a package that lets the user keep track of multiple coordinate frames over time:
 	```bash
-	 sudo apt-get install ros-melodic-geographic-msgs
+	 sudo apt install ros-melodic-geographic-msgs
 
 5. Install move-base-msgs. This is necessary to perform some actions:
 	```bash
-	 sudo apt-get install ros-melodic-move-base
-	 sudo apt-get install ros-melodic-move-base-msgs 
+	 sudo apt install ros-melodic-move-base
+	 sudo apt install ros-melodic-move-base-msgs
 
+6. Install catkin tools, which will be used to build the project:
+	```bash
+	sudo apt install python-catkin-tools
+	``` 
 
 ## Step 2: Create a ROS workspace
 
 1. creating a catkin workspace:
 	```bash
-	mkdir -p ~/manta_ws/src
-	cd ~/manta_ws
+	mkdir -p ~/vortex_ws/src
+	cd ~/vortex_ws
 	catkin_init_workspace
 	```
 
 2. building the workspace created:
 	```bash
-	cd ~/manta_ws/
+	cd ~/vortex_ws/
 	catkin build
-	```
-
-	Note: if you get the error message "catkin: command not found", run the following command:  
-
-	```bash
-	sudo apt-get install python-catkin-tools
 	```
 	
 3. source the current workspace:
 	```bash
-	echo "source manta_ws/devel/setup.bash" >> ~/.bashrc
+	echo "source vortex_ws/devel/setup.bash" >> ~/.bashrc
 	```
 	
 4. close the current terminal.
@@ -68,9 +64,9 @@ Explainations for the dependencies:
 
 ## Step 3: Download and build Vortex AUV and vortex_msgs
 
-1. Enter the folder where you want to clone the repostory:
+1. Enter the folder where you want to clone the repository:
 	```bash
-	 cd manta_ws/src
+	 cd vortex_ws/src
 	```
 
 2. Clone the repository: 
@@ -81,6 +77,6 @@ Explainations for the dependencies:
 
 3. Compile the code by running "catkin build" inside the workspace:
 	```bash
-	 cd ~/manta_ws/
+	 cd ~/vortex_ws/
 	 catkin build vortex_msgs
 	 catkin build
