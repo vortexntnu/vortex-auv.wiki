@@ -3,7 +3,7 @@
 ## Prerequisites
 
 * Ubuntu 18
-* ROS melodic for ubuntu (Follow the official [installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu))
+* ROS melodic (Follow the official [installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu))
 
 
 ## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
