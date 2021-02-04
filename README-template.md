@@ -4,7 +4,7 @@ Every package should contain a readme. The content of the readme should follow, 
 ```
 # <name of package>
 
-Description of what this package is, does, and why it is needed. 
+Description of what this package is, what it does, and why it is needed. 
 
 ## Inputs and outputs
 
