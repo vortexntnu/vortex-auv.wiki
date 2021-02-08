@@ -9,4 +9,5 @@ You can find the current IP addresses in the IP addresses tab in the software ch
 ## Tips and tricks
 
 * A very convenient way to develop code over VPN is to connect to the computer over VS codes ssh extension. This allows for development almost like on a local machine. 
-* [Webviz](https://webviz.io/app/) can be used to visualize the simulator when working over vs codes ssh extension. 
+* [Webviz](https://webviz.io/app/) can be used to visualize the simulator when working over VS codes ssh extension. 
+* `ssh -X vortex@<ip address>` allows you to open images and pdfs from the remote computer with a GUI from your local computer. 
