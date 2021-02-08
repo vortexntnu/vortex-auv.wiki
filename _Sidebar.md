@@ -6,6 +6,7 @@ Development Guidelines
 - [[README template]]
 - [[Python]]
 - [C++](Cpp)
+- [[working over ssh]]
 
 User Manual
 - [[Software installation]]
