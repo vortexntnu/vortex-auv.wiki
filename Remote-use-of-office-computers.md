@@ -28,7 +28,7 @@ sudo ufw allow ssh
 This will be enough to let external computers connect over ssh, and run the ros system. Gazebo will however not be able to launch its camera sensors, there is no DISPLAY available to the ssh process. This can be solved by doing the following  
 1. (if you are using a VM and not an office computer: install ubuntu-desktop)
 2. `sudo nano /etc/gdm3/custom.conf` uncomment autologin and specify the username (usually vortex)
-3. reboot
-4. `sudo nano /etc/X11/Xwrapper.config` replace _console_ with _anybody_ in the bottom line 
+3. `sudo nano /etc/X11/Xwrapper.config` replace _console_ with _anybody_ in the bottom line 
+4. reboot
 
 
