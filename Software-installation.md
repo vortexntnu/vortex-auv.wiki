@@ -132,28 +132,6 @@ Explanations for the dependencies:
 	 source ./devel/setup.bash
 	```
 
-### 4. Download and build Vortex AUV ##
--------------------------
-1. Enter the folder where you want to clone the repostory:
-	```bash
-	 cd manta_ws/src
-	```
-
-2. Clone the repository: 
-	```bash
-	  git clone https://github.com/vortexntnu/Vortex-AUV.git
-	  git clone https://github.com/vortexntnu/vortex_msgs.git
-	```
-
-Ps. Can also be manually download the zip-folder in the up-right corner and extract the file <br />
-inside the src-folder of you workspace
-
-3. Compile the code by running "catkin build" inside the workspace:
-	```bash
-	 cd ~/manta_ws/
-	 catkin build vortex_msgs
-	 catkin build
-
 # Vortex-Simulator installation
 
 ## Prerequisites
