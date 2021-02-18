@@ -11,8 +11,9 @@ Development Guidelines
 User Manual
 - [[Software installation]]
 - [[Gladlaks]]
-    - [[Gladlaks hardware configuration]]
     - [[Connecting to Gladlaks]]
+    - [[Gladlaks hardware configuration]]
+
 - [[Pool testing at MC-Lab]]
 
 
