@@ -83,6 +83,77 @@ Explanations for the dependencies:
 	 catkin build vortex_msgs
 	 catkin build
 
+## Step 4: Install the ZED-ROS-Wrapper
+[Official documentation](https://www.stereolabs.com/docs/ros/)
+
+1. Download and install ZED SDK
+    1. Download from [Stereolabs](https://www.stereolabs.com/developers/release/)
+	2. Enter the directory with the file:
+	```bash
+	 cd path/to/download/folder
+	```
+	3. Make the file executable:
+	```
+	 chmod +x ZED_SDK_Ubuntu18_v3.0.run
+	```
+	4. Run the installer:
+	```
+	 ./ZED_SDK_Ubuntu18_v3.0.run
+	```
+
+
+2. Enter the catkin workspace:
+	```bash
+	 cd ~/manta_ws/src
+	```
+
+3. Clone the zed-ros-wrapper repo:
+	```bash
+	 git clone https://github.com/stereolabs/zed-ros-wrapper.git
+	```
+
+4. Jump up to parent directory:
+	```bash
+	 cd ../
+	```
+
+5. Install dependencies:
+	```bash
+	 rosdep install --from-paths src --ignore-src -r -y
+	```
+
+6. Build the package:
+	```bash
+	 catkin build
+	```
+
+7. Source the package:
+	```bash
+	 source ./devel/setup.bash
+	```
+
+### 4. Download and build Vortex AUV ##
+-------------------------
+1. Enter the folder where you want to clone the repostory:
+	```bash
+	 cd manta_ws/src
+	```
+
+2. Clone the repository: 
+	```bash
+	  git clone https://github.com/vortexntnu/Vortex-AUV.git
+	  git clone https://github.com/vortexntnu/vortex_msgs.git
+	```
+
+Ps. Can also be manually download the zip-folder in the up-right corner and extract the file <br />
+inside the src-folder of you workspace
+
+3. Compile the code by running "catkin build" inside the workspace:
+	```bash
+	 cd ~/manta_ws/
+	 catkin build vortex_msgs
+	 catkin build
+
 # Vortex-Simulator installation
 
 ## Prerequisites
