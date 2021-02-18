@@ -13,7 +13,9 @@ User Manual
 - [[Gladlaks]]
     - [[Connecting to Gladlaks]]
     - [[Gladlaks hardware configuration]]
-
+- [[Manta]]
+    - [[Connecting to Manta]]
+    - [[Manta hardware configuration]]
 - [[Pool testing at MC-Lab]]
 
 
