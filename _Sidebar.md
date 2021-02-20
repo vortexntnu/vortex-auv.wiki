@@ -13,6 +13,7 @@ User Manual
 - [[Gladlaks]]
     - [[Connecting to Gladlaks]]
     - [[Gladlaks hardware configuration]]
+    - [[Camera]]
 - [[Manta]]
     - [[Connecting to Manta]]
     - [[Manta hardware configuration]]
