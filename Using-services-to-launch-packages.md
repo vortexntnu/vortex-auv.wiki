@@ -14,3 +14,18 @@ ExecStart=/home/username/path_to/startup.sh
 [Install]
 WantedBy=multi-user.target
 ```
+
+Create a startup.sh file and place somewhere. It should look something like:
+
+```bash
+#!/bin/bash
+source /opt/ros/melodic/setup.bash
+cd ~/catkin_ws
+catkin build
+source devel/setup.bash
+
+## Workaround for headless gazebo (probably not needed for regular system run, usefull with ssh to run simulations in the background)
+export DISPLAY=:0.0
+
+roslaunch package_name some_launch_file.launch
+```
