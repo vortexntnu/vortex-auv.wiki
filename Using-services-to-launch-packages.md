@@ -1,6 +1,6 @@
 Add the following in a file called filename.service and move this file into /lib/systemd/system/
 
-With the file her run the command "sudo systemctl enable filename.service" to enable the startup.sh to run at boot. Other usefull commands are "sudo systemctl start/stop/restart/status/etc".
+With the file her run the command `sudo systemctl enable filename.service` to enable the startup.sh to run at boot. Other usefull commands are `sudo systemctl start/stop/restart/status/etc`.
 
 ```bash
 [Unit]
