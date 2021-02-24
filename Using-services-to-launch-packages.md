@@ -1,4 +1,5 @@
 
+```bash
 [Unit]
 Description=vortex startup
 
@@ -9,3 +10,4 @@ ExecStart=/home/username/path_to/startup.sh
 
 [Install]
 WantedBy=multi-user.target
+```
