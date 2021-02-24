@@ -1,5 +1,5 @@
 [Unit]
-Description=eq_robot startup
+Description=vortex startup
 
 [Service]
 User=username
