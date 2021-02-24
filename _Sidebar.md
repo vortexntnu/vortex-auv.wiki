@@ -10,6 +10,7 @@ Development Guidelines
 
 User Manual
 - [[Software installation]]
+- [[Using services to launch packages]]
 - [[Gladlaks]]
     - [[Connecting to Gladlaks]]
     - [[Gladlaks hardware configuration]]
