@@ -13,6 +13,7 @@ User Manual
 - [[Using services to launch packages]]
 - [[Gladlaks]]
     - [[Connecting to Gladlaks]]
+    - [[Transfering files to Gladlaks]]
     - [[Gladlaks hardware configuration]]
     - [[Camera]]
 - [[Manta]]
