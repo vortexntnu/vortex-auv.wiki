@@ -10,4 +10,4 @@ Transferring to your machine from Gladlaks:
 scp vortex@10.42.0.1:/Xavier/local/file /destination/on/your/machine
 ```
 
-Note: add the flag -r to transfer folders and subfolders, i.e. `scp -r ...`
+Note: add the flag `-r` to transfer folders and subfolders, i.e. `scp -r ...`
