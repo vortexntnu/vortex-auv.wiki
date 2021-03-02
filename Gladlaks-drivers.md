@@ -1,6 +1,6 @@
 ### IMU - Stim 300
 Publishes
-- imu/data_raw (sensor_msgs::Imu)
+- imu/data_raw (sensor_msgs/Imu)
 
 Repo: [stim300](https://github.com/vortexntnu/stim300)
 
