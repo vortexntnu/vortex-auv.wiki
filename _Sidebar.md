@@ -14,6 +14,7 @@ User Manual
 - [[Gladlaks]]
     - [[Connecting to Gladlaks]]
     - [[Transfering files to Gladlaks]]
+    - [[Gladlaks drivers]]
     - [[Gladlaks hardware configuration]]
     - [[Camera]]
 - [[Manta]]
