@@ -72,4 +72,4 @@ The Qualisys motion capture system (QMCS) is available through a network interfa
 ```
 roslaunch mocap_qualisys comp_qualisys.launch server_address:=192.168.0.20
 ```
-where `192.168.0.20` is the IP address of QMCS. The port is 22222 which is default in ros driver. The driver publishes `nav_msgs/Odometry` on topic `` 
+where `192.168.0.20` is the IP address of QMCS. The port is 22222 which is default in ros driver. The driver publishes `nav_msgs/Odometry` on topic. Contact Torgeir Wahl if you have problems with the setup. 
