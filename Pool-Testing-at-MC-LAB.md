@@ -65,3 +65,11 @@ Try resetting the camera system with the switch located at the other end of the 
 3. Turn off all light sources in and around the pool area.
 4. Make sure to use the small markers, as the large ones will reflect less than the frame itself..
 5. You may also want to define the marker size range in Advanced > Marker limits > Marker size
+
+
+### ROS driver by KTH
+The Qualisys motion capture system (QMCS) is available through a network interface on the local network at mc-lab. This local network is available over the bottom switch in the middle of the room, or the mc-lab wifi network. KTH has developed a [very nice ros driver](https://github.com/KTH-SML/motion_capture_system) that connects to QMCS over this local network. After cloning and build it can be launched with 
+```
+roslaunch mocap_qualisys comp_qualisys.launch server_address:=192.168.0.20
+```
+where `192.168.0.20` is the IP address of QMCS. The port is 22222 which is default in ros driver. The driver publishes `nav_msgs/Odometry` on topic `` 
