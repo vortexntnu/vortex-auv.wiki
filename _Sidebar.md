@@ -17,6 +17,7 @@ User Manual
     - [[Gladlaks drivers]]
     - [[Gladlaks hardware configuration]]
     - [[Camera]]
+    - [[Water proofing]]
 - [[Manta]]
     - [[Connecting to Manta]]
     - [[Manta hardware configuration]]
