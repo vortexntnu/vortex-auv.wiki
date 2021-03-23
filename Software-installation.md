@@ -10,7 +10,7 @@
 
 Quick command for installing all dependencies:  
 ```
-sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python-catkin-tools
+sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python-catkin-tools python-openpyxl
 ```
 
 Explanations for the dependencies: 
@@ -39,6 +39,10 @@ Explanations for the dependencies:
 6. Install catkin tools, which will be used to build the project:
 	```bash
 	sudo apt install python-catkin-tools
+	``` 
+7. Install openpyxl, which is used for parsing an excel sheet in PCA9685_thruster_interface
+	```bash
+	sudo apt install python-openpyxl
 	``` 
 
 ## Step 2: Create a ROS workspace
