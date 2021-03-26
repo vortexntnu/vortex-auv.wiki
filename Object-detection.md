@@ -114,7 +114,10 @@ source devel/setup.bash
 6. Change subscribed topics in darknet ROS config to match published topics from ZED camera:
 ```
 # line 4 in /darknet_ros/config/ros.yaml
- 
+topic: /zed2/zed_node/stereo_raw/image_raw_color
+
+# line 6
+dmap_topic: /zed2/zed_node/depth/depth_registered
 ```
 <br>
 
