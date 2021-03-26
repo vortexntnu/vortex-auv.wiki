@@ -7,7 +7,46 @@ Stereolabs ZED camera can be integrated for use with Darknet ROS package for obj
 - Nvidia CUDA setup
 ---
 
-### Setup
+### ZED ROS Wrapper Setup
+1. Create catkin workspace:
+```
+mkdir ~/zed_ros_wrapper
+cd ~/darknet_ws
+mkdir src
+```
+<br>
+
+2. Clone ZED ROS wrapper:
+```
+cd src
+git clone https://github.com/stereolabs/zed-ros-wrapper
+```
+<br>
+
+3. Get ROS dependencies:
+```
+cd ..
+rosdep install --from-paths src --ignore-src -r -y
+
+```
+<br>
+
+3. Build catkin workspace:
+```
+catkin build
+```
+<br>
+
+4. Source catkin workspace:
+```
+source ./devel/setup.bash
+```
+<br>
+
+
+---
+
+### Darknet ROS ZED Setup
 
 1. Create catkin workspace:
 ```
@@ -62,6 +101,20 @@ catkin build
 5. Source workspace:
 ```
 source devel/setup.bash
+```
+<br>
+
+6. Enable ZED camera in ROS launch:
+```
+# line 16 in /darknet_ros/launch/darknet_ros.launch
+<arg name="zed"    default="true"/>
+```
+<br>
+
+6. Change subscribed topics in darknet ROS config to match published topics from ZED camera:
+```
+# line 4 in /darknet_ros/config/ros.yaml
+ 
 ```
 <br>
 
