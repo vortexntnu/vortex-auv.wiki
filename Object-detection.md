@@ -111,7 +111,7 @@ source devel/setup.bash
 ```
 <br>
 
-6. Change subscribed topics in darknet ROS config to match published topics from ZED camera:
+7. Change subscribed topics in darknet ROS config to match published topics from ZED camera:
 ```
 # line 4 in /darknet_ros/config/ros.yaml
 topic: /zed2/zed_node/stereo_raw/image_raw_color
@@ -121,7 +121,7 @@ dmap_topic: /zed2/zed_node/depth/depth_registered
 ```
 <br>
 
-6. Download weights:
+8. Download weights:
 ```
 cd darknet_ws/src/darknet_ros_zed/darknet_ros/yolo_network_config/weights/
 ```
@@ -137,7 +137,7 @@ wget http://pjreddie.com/media/files/yolov2-tiny-voc.weights
 ```
 <br>
 
-7. (Optional) Use your own detection objects<br>
+9. (Optional) Use your own detection objects<br>
 In order to use your own detection objects you need to provide your weights and your cfg file inside the directories:
 ```
 darknet_ws/src/darknet_ros_zed/darknet_ros/yolo_network_config/weights/
@@ -154,14 +154,14 @@ Then in the launch file you have to point to your new config file in the line:
 ```
 <br>
 
-8. (Optional) Unit Tests<br>
+10. (Optional) Unit Tests<br>
 Run the unit tests using the Catkin Command Line Tools:
 ```
 catkin build darknet_ros --no-deps --verbose --catkin-make-args run_tests
 ```
 You will (maybe) see an image popping up.
 
-9. Run Darknet using ROS launch:
+11. Run Darknet using ROS launch:
 ```
 roslaunch darknet_ros darknet_ros.launch
 ``` 
