@@ -1,6 +1,6 @@
-****************  Written by Jaehyeong Hwang ***************** <br/>
-*** explaining theory behind quaternion_pd_controller.cpp *** <br/>
-***************** First written on 19.10.2020 ********************<br/>
+Written by Jaehyeong Hwang  
+explaining theory behind quaternion_pd_controller.cpp  
+First written on 19.10.2020  
 
 <div class="text-blue">
   <a href="#" class="text-inherit">Line 10</a>
