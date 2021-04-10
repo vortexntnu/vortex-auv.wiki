@@ -44,13 +44,10 @@ Explanations for the dependencies:
 	```bash
 	sudo apt install python-openpyxl
 	``` 
-
-And from pip:  
-Install bluerobotics-ping, which is used by the ping360 sonar
-	```
-	pip install bluerobotics-ping
-	``` 
-
+8. Install bluerobotics-ping, which is used by the ping360 sonar  
+       ```bash
+       	pip install bluerobotics-ping
+       ```
 ## Step 2: Create a ROS workspace
 
 1. creating a catkin workspace:
