@@ -1,5 +1,16 @@
 # Vortex-AUV installation
 
+## Noetic requirements:
+```
+sudo apt install protobuf-compiler ros-noetic-rosbridge-server ros-noetic-message-to-tf ros-noetic-geographic-msgs ros-noetic-move-base ros-noetic-move-base-msgs python3-osrf-pycommon python3-openpyxl python-yaml python-enum34 python3-pip
+```
+
+then
+
+```
+pip3 install pyquaternion
+```
+
 ## Prerequisites
 
 * Ubuntu 18
