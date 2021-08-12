@@ -11,6 +11,19 @@ then
 pip3 install pyquaternion
 ```
 
+To get rid of any pesky python2 errors still left behind
+
+```
+sudo apt remove python2
+sudo apt autoremove
+sudo apt install python-is-python3
+```
+
+and lastly, 
+
+```
+pip3 install rospkg
+```
 ## Prerequisites
 
 * Ubuntu 18
