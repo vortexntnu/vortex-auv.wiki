@@ -8,7 +8,7 @@ sudo apt install protobuf-compiler ros-noetic-rosbridge-server ros-noetic-messag
 then
 
 ```
-pip3 install pyquaternion
+pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685
 ```
 
 To get rid of any pesky python2 errors still left behind
