@@ -19,13 +19,14 @@ then
 pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685 rospkg bluerobotics-ping
 ```
 
-To get rid of any pesky python2 errors still left behind
+To get rid of any pesky python2 errors still left behind, run:
 
 ```
 sudo apt remove python2
 sudo apt autoremove
 sudo apt install python-is-python3
 ```
+Note that this removes python2 from your system entirely!
 
 ## Step 2: Create a ROS workspace
 
