@@ -1,6 +1,14 @@
 # Vortex-AUV installation
 
-## Noetic requirements:
+
+## Prerequisites
+
+* Ubuntu 20.04
+* ROS noetic (Follow the official [installation guide](http://wiki.ros.org/noetic/Installation/Ubuntu))
+
+
+## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
+
 ```
 sudo apt install protobuf-compiler ros-noetic-rosbridge-server ros-noetic-message-to-tf ros-noetic-geographic-msgs ros-noetic-move-base ros-noetic-move-base-msgs python3-osrf-pycommon python3-openpyxl python-yaml python-enum34 python3-pip python3-catkin-tools
 ```
@@ -8,7 +16,7 @@ sudo apt install protobuf-compiler ros-noetic-rosbridge-server ros-noetic-messag
 then
 
 ```
-pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685 rospkg
+pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685 rospkg bluerobotics-ping
 ```
 
 To get rid of any pesky python2 errors still left behind
@@ -19,19 +27,6 @@ sudo apt autoremove
 sudo apt install python-is-python3
 ```
 
-## Prerequisites
-
-* Ubuntu 18
-* ROS melodic (Follow the official [installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu))
-
-
-## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
-
-
-8. Install bluerobotics-ping, which is used by the ping360 sonar  
-       ```
-       	pip install bluerobotics-ping
-       ```
 ## Step 2: Create a ROS workspace
 
 1. creating a catkin workspace:
@@ -48,7 +43,7 @@ sudo apt install python-is-python3
 	
 3. source the current workspace:
 	```bash
-	echo "source vortex_ws/devel/setup.bash" >> ~/.bashrc
+	echo "source ~/vortex_ws/devel/setup.bash" >> ~/.bashrc
 	```
 	
 4. close the current terminal.
@@ -58,20 +53,19 @@ sudo apt install python-is-python3
 
 1. Enter the folder where you want to clone the repository:
 	```bash
-	 cd vortex_ws/src
+	 cd ~/vortex_ws/src
 	```
 
 2. Clone the repository: 
 	```bash
 	  git clone https://github.com/vortexntnu/Vortex-AUV.git
-	  git clone https://github.com/vortexntnu/vortex_msgs.git
 	```
 
 3. Compile the code by running "catkin build" inside the workspace:
 	```bash
-	 cd ~/vortex_ws/
-	 catkin build vortex_msgs
-	 catkin build
+	 cd ~/vortex_ws/ && catkin build
+        ```
+
 
 ## Step 4: Install the ZED-ROS-Wrapper
 [Official documentation](https://www.stereolabs.com/docs/ros/)
@@ -94,7 +88,7 @@ sudo apt install python-is-python3
 
 2. Enter the catkin workspace:
 	```bash
-	 cd ~/manta_ws/src
+	 cd ~/vortex_ws/src
 	```
 
 3. Clone the zed-ros-wrapper repo:
@@ -126,8 +120,8 @@ sudo apt install python-is-python3
 
 ## Prerequisites
 
-* Ubuntu 18
-* ROS melodic
+* Ubuntu 20
+* ROS noetic
 * Vortex-AUV must be installed
 
 ## Installation
