@@ -27,42 +27,7 @@ sudo apt install python-is-python3
 
 ## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
 
-Quick command for installing all dependencies:  
-```
-sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python-catkin-tools python-openpyxl
-```
 
-Explanations for the dependencies: 
-
-1. Install the protobuf library, which is used as interface to Gazebo:
-	```bash
-	 sudo apt install protobuf-compiler
-
-2. Install rosbridge-server to interface with sensor and actuator drivers on the physical Manta.
-	```bash
-	 sudo apt install ros-melodic-rosbridge-server
-  
-3. Install tf. tf is a package that lets the user keep track of multiple coordinate frames over time:
-	```bash
-	 sudo apt install ros-melodic-message-to-tf
-
-4. Install tf. tf is a package that lets the user keep track of multiple coordinate frames over time:
-	```bash
-	 sudo apt install ros-melodic-geographic-msgs
-
-5. Install move-base-msgs. This is necessary to perform some actions:
-	```bash
-	 sudo apt install ros-melodic-move-base
-	 sudo apt install ros-melodic-move-base-msgs
-
-6. Install catkin tools, which will be used to build the project:
-	```bash
-	sudo apt install python-catkin-tools
-	``` 
-7. Install openpyxl, which is used for parsing an excel sheet in PCA9685_thruster_interface
-	```bash
-	sudo apt install python-openpyxl
-	``` 
 8. Install bluerobotics-ping, which is used by the ping360 sonar  
        ```
        	pip install bluerobotics-ping
@@ -71,9 +36,8 @@ Explanations for the dependencies:
 
 1. creating a catkin workspace:
 	```bash
-	mkdir -p ~/vortex_ws/src
-	cd ~/vortex_ws
-	catkin_init_workspace
+	mkdir -p ~/vortex_ws/src && cd ~/vortex_ws
+	catkin build
 	```
 
 2. building the workspace created:
