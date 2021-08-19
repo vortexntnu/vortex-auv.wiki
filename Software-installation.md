@@ -8,7 +8,7 @@ sudo apt install protobuf-compiler ros-noetic-rosbridge-server ros-noetic-messag
 then
 
 ```
-pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685
+pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685 rospkg
 ```
 
 To get rid of any pesky python2 errors still left behind
@@ -19,11 +19,6 @@ sudo apt autoremove
 sudo apt install python-is-python3
 ```
 
-and lastly, 
-
-```
-pip3 install rospkg
-```
 ## Prerequisites
 
 * Ubuntu 18
