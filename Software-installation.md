@@ -50,7 +50,7 @@ Note that this removes python2 from your system entirely!
 4. close the current terminal.
 
 
-## Step 3: Download and build Vortex AUV and vortex_msgs
+## Step 3: Download and build Vortex AUV
 
 1. Enter the folder where you want to clone the repository:
 	```bash
@@ -65,7 +65,7 @@ Note that this removes python2 from your system entirely!
 3. Compile the code by running "catkin build" inside the workspace:
 	```bash
 	 cd ~/vortex_ws/ && catkin build
-        ```
+	```
 
 
 ## Step 4: Install the ZED-ROS-Wrapper
