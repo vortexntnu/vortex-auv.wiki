@@ -1,6 +1,6 @@
 
 ## Intro
-The Gladlaks AUV has an NVIDIA Jetson AGX Xavier as it's main computer. This computer runs the entire ROS stack, and is connected to all sensors and MCUs in the system. The Jetson is the computer you need to connect to in order to run mission scripts.
+The Beluga AUV has an NVIDIA Jetson AGX Xavier as it's main computer. This computer runs the entire ROS stack, and is connected to all sensors and MCUs in the system. The Jetson is the computer you need to connect to in order to run mission scripts.
 
 ## Connecting to the Xavier
 
