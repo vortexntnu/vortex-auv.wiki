@@ -1,5 +1,5 @@
 ## Intro
-Gladlaks uses a Stereolabs ZED 2 stereo camera for all of its image acquisition. This camera comes with a powerful [SDK](https://www.stereolabs.com/developers/release/) that supports depth sensing, mapping etc. Stereolabs has also made a ROS wrapper that we use to integrate the camera in Gladlaks' ROS stack.
+Beluga uses a Stereolabs ZED 2 stereo camera for all of its image acquisition. This camera comes with a powerful [SDK](https://www.stereolabs.com/developers/release/) that supports depth sensing, mapping etc. Stereolabs has also made a ROS wrapper that we use to integrate the camera in Belugas ROS stack.
 
 ## Using the camera in ROS
 The camera can be run through ROS by using some simple commands. The Xavier has all prerequisites installed. 
