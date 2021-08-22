@@ -18,7 +18,7 @@ If the above method is not working, the static IP for the Xavier may not be up o
 1. Connect your PC to the Xavier via the USB-C port on the Xavier. Make sure that the Xavier is powered externally.
 2. A connection named `NVIDIA Ethernet` should then show up. Connect to this.
 3. You should now be able to connect to the Xavier by `ssh vortex@192.168.55.1`. If this does not work, make sure that the NVIDIA Ethernet connection has given you the IP `192.168.55.100`
-4. Once connected, you can optionally configure the normal ethernet connection again by typing `sudo ifconfig eth0 10.42.0.1 netmask 255.255.255.0`. Make sure the eth0-interface is UP (this can be checked with `ip a`. The word after "state" is what you are looking for). If it is DOWN, bring it up by `sudo ifup eth0`.
+4. Once connected, you can optionally configure the normal ethernet connection again by typing `sudo ifconfig eth0 192.168.0.100 netmask 255.255.255.0`. Make sure the eth0-interface is UP (this can be checked with `ip a`. The word after "state" is what you are looking for). If it is DOWN, bring it up by `sudo ifup eth0`.
 
 ## DHCP setup
 
