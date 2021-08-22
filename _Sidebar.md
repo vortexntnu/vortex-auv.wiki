@@ -7,6 +7,7 @@ User Manual
     - [[Beluga drivers]]
     - [[Beluga hardware configuration]]
     - [[Beluga vision]]
+        - [[Object detection]]
     - [[Water proofing]]
 - [[Manta]]
     - [[Connecting to Manta]]
