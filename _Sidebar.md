@@ -1,13 +1,4 @@
 [**HOME**](Home)
-
-
-Development Guidelines
-- [[GitHub]]
-- [[README template]]
-- [[Python]]
-- [C++](Cpp)
-- [[Remote use of office computers]]
-
 User Manual
 - [[Software installation]]
 - [[Gladlaks]]
@@ -23,6 +14,13 @@ User Manual
 - [[Pool testing at MC-Lab]]
 - [[Using services to launch packages]]
 
+
+Development Guidelines
+- [[GitHub]]
+- [[README template]]
+- [[Python]]
+- [C++](Cpp)
+- [[Remote use of office computers]]
 
 Documentation
 - [[Software architecture]]
