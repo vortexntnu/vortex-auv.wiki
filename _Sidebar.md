@@ -10,7 +10,6 @@ Development Guidelines
 
 User Manual
 - [[Software installation]]
-- [[Using services to launch packages]]
 - [[Gladlaks]]
     - [[Connecting to Gladlaks]]
     - [[Transfering files to Gladlaks]]
@@ -22,6 +21,7 @@ User Manual
     - [[Connecting to Manta]]
     - [[Manta hardware configuration]]
 - [[Pool testing at MC-Lab]]
+- [[Using services to launch packages]]
 
 
 Documentation
