@@ -1,1 +1,0 @@
-This module should contain everything you need to successfully run the Gladlaks AUV
