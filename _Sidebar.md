@@ -1,11 +1,11 @@
 [**HOME**](Home)
 User Manual
 - [[Software installation]]
-- [[Gladlaks]]
+- [[Beluga]]
     - [[Connecting to Beluga]]
     - [[Transfering files to Beluga]]
-    - [[Belugadrivers]]
-    - [[Belugahardware configuration]]
+    - [[Beluga drivers]]
+    - [[Beluga hardware configuration]]
     - [[Beluga vision]]
     - [[Water proofing]]
 - [[Manta]]
