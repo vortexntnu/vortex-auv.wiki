@@ -125,7 +125,58 @@ Note that this removes python2 from your system entirely!
 * ROS noetic
 * Vortex-AUV must be installed
 
-## Installation
+## Installation (docker)
+## 1. Installation ##
+Install Docker and docker-compose:  
+```bash
+sudo apt-get update && sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
+```
+
+```bash
+ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+```
+
+```bash
+sudo apt-get update && sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+
+```bash
+ sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
+
+```bash
+sudo chmod +x /usr/local/bin/docker-compose
+```
+
+```bash
+sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
+```
+
+## 2. Build and run the container
+Once Docker and docker-compose is installed, you can clone the repo and build the container that the simulator runs in:
+
+```bash
+git clone -b master_containerized https://github.com/vortexntnu/Vortex-Simulator/
+```
+
+```bash
+cd ./Vortex-Simulator && sudo docker-compose build
+```
+
+```bash
+sudo docker-compose up -d vortex-simulator
+```
+
+```bash
+sudo docker-compose exec vortex-simulator /bin/bash
+```
+
+You are now inside the container, and may build the simulator. 
+
+```bash
+cd ~/sim_ws && catkin build
+```
+## Installation (non-docker)
 
 1. Enter the folder where you want to clone the repository:
 	```bash
