@@ -14,7 +14,7 @@ sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-mess
 ```
 
 ```
-pip install rospkg pyquaternion
+pip install rospkg pyquaternion vcs
 ```
 
 
