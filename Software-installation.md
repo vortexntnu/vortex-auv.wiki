@@ -5,7 +5,7 @@
 
 * Ubuntu 18.04
 * ROS melodic (Follow the official [installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu))
-* [A system with Git SSH and PAT setup completed!](Git key setup)
+* [A system with Git SSH and PAT setup completed!](Git-key-setup)
 
 
 ## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
