@@ -5,16 +5,22 @@
 
 * Ubuntu 18.04
 * ROS melodic (Follow the official [installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu))
+* [A system with Git SSH and PAT setup completed!]()
 
 
 ## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
 
 ```
-sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python3-osrf-pycommon python-openpyxl python-yaml python-enum34 python-pip python-catkin-tools libgeographic-dev
+sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python-osrf-pycommon python-openpyxl python-yaml python-enum34 python-pip python-catkin-tools libgeographic-dev
 ```
 
 ```
-pip install rospkg pyquaternion vcs
+pip install rospkg pyquaternion python-vcstool
+```
+
+```
+cd ~/vortex_ws/src
+vcs import --skip-existing --input Vortex-AUV/dependencies.repos
 ```
 
 
