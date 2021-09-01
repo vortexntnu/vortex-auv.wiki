@@ -1,5 +1,6 @@
 [**HOME**](Home)
 User Manual
+- [[Git key setup]]
 - [[Software installation]]
 - [[Beluga]]
     - [[Connecting to Beluga]]
