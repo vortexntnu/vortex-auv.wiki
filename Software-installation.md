@@ -13,6 +13,11 @@
 sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python3-osrf-pycommon python3-openpyxl python-yaml python-enum34 python3-pip python3-catkin-tools libgeographic-dev
 ```
 
+```
+pip3 install rospkg pyquaternion
+```
+
+
 ## Step 2: Create a ROS workspace
 
 1. creating and initializing a catkin workspace:
