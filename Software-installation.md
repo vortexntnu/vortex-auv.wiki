@@ -3,30 +3,15 @@
 
 ## Prerequisites
 
-* Ubuntu 20.04
-* ROS noetic (Follow the official [installation guide](http://wiki.ros.org/noetic/Installation/Ubuntu))
+* Ubuntu 18.04
+* ROS melodic (Follow the official [installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu))
 
 
 ## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
 
 ```
-sudo apt install protobuf-compiler ros-noetic-rosbridge-server ros-noetic-message-to-tf ros-noetic-geographic-msgs ros-noetic-move-base ros-noetic-move-base-msgs python3-osrf-pycommon python3-openpyxl python-yaml python-enum34 python3-pip python3-catkin-tools libgeographic-dev
+sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python3-osrf-pycommon python3-openpyxl python-yaml python-enum34 python3-pip python3-catkin-tools libgeographic-dev
 ```
-
-then
-
-```
-pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685 rospkg bluerobotics-ping
-```
-
-To get rid of any pesky python2 errors still left behind, run:
-
-```
-sudo apt remove python2
-sudo apt autoremove
-sudo apt install python-is-python3
-```
-Note that this removes python2 from your system entirely!
 
 ## Step 2: Create a ROS workspace
 
@@ -193,3 +178,26 @@ cd ~/sim_ws && catkin build
 	cd ~/vortex_ws/
 	catkin build
 	```
+
+
+### Additional notes
+Dependencies for ROS Noetic in case of upgrade:
+
+```
+sudo apt install protobuf-compiler ros-noetic-rosbridge-server ros-noetic-message-to-tf ros-noetic-geographic-msgs ros-noetic-move-base ros-noetic-move-base-msgs python3-osrf-pycommon python3-openpyxl python-yaml python-enum34 python3-pip python3-catkin-tools libgeographic-dev
+```
+
+then
+
+```
+pip3 install pyquaternion smbus scipy websocket-client adafruit_pca9685 rospkg bluerobotics-ping
+```
+
+To get rid of any pesky python2 errors still left behind, run:
+
+```
+sudo apt remove python2
+sudo apt autoremove
+sudo apt install python-is-python3
+```
+Note that this removes python2 from your system entirely!
