@@ -15,24 +15,18 @@ sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-mess
 
 ## Step 2: Create a ROS workspace
 
-1. creating a catkin workspace:
+1. creating and initializing a catkin workspace:
 	```bash
 	mkdir -p ~/vortex_ws/src && cd ~/vortex_ws
 	catkin build
 	```
-
-2. building the workspace created:
-	```bash
-	cd ~/vortex_ws/
-	catkin build
-	```
 	
-3. source the current workspace:
+2. source the current workspace:
 	```bash
 	echo "source ~/vortex_ws/devel/setup.bash" >> ~/.bashrc
 	```
 	
-4. close the current terminal.
+3. close the current terminal.
 
 
 ## Step 3: Download and build Vortex AUV
