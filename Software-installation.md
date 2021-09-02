@@ -8,23 +8,7 @@
 * [A system with Git SSH and PAT setup completed!](Git-key-setup)
 
 
-## Step 1: Install dependencies to interface with drivers, Gazebo, etc.
-
-```
-sudo apt install protobuf-compiler ros-melodic-rosbridge-server ros-melodic-message-to-tf ros-melodic-geographic-msgs ros-melodic-move-base ros-melodic-move-base-msgs python-osrf-pycommon python-openpyxl python-yaml python-enum34 python-pip python-catkin-tools libgeographic-dev
-```
-
-```
-pip install rospkg pyquaternion python-vcstool
-```
-
-```
-cd ~/vortex_ws/src
-vcs import --skip-existing --input Vortex-AUV/dependencies.repos
-```
-
-
-## Step 2: Create a ROS workspace
+## Step 1: Create a ROS workspace
 
 1. creating and initializing a catkin workspace:
 	```bash
@@ -40,25 +24,46 @@ vcs import --skip-existing --input Vortex-AUV/dependencies.repos
 3. close the current terminal.
 
 
-## Step 3: Download and build Vortex AUV
+## Step 2: Download the required repositories and dependencies
 
 1. Enter the folder where you want to clone the repository:
 	```bash
 	 cd ~/vortex_ws/src
 	```
 
-2. Clone the repository: 
+2. Clone the main repository: 
 	```bash
 	  git clone https://github.com/vortexntnu/Vortex-AUV.git
 	```
 
-3. Compile the code by running "catkin build" inside the workspace:
+3. Enter the main repo
+	```
+	cd Vortex-AUV
+	```
+
+4. Fetch apt-package dependencies
+	```
+	xargs -a packages.txt sudo apt-get install
+
+	```
+
+5. Install python dependencies
+	```
+	pip install -r requirements.txt
+	```
+
+6. Fetch the other required repositories
+	```
+	cd ~/vortex_ws/src
+	vcs import --skip-existing --input Vortex-AUV/dependencies.repos
+	```
+
+7. Compile by running "catkin build" inside the workspace:
 	```bash
 	 cd ~/vortex_ws/ && catkin build
 	```
 
-
-## Step 4: Install the ZED-ROS-Wrapper
+## Step 4 (IF USING CAMERA): Install the ZED-ROS-Wrapper
 [Official documentation](https://www.stereolabs.com/docs/ros/)
 
 1. Download and install ZED SDK
