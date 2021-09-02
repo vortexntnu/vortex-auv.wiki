@@ -44,7 +44,6 @@
 4. Fetch apt-package dependencies
 	```
 	xargs -a packages.txt sudo apt-get install
-
 	```
 
 5. Install python dependencies
