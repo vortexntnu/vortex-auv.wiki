@@ -18,7 +18,7 @@ User Manual
 
 
 Development Guidelines
-- [[GitHub]]
+- [[Contributing]]
 - [[README template]]
 - [[Python]]
 - [C++](Cpp)
