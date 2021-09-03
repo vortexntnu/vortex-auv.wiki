@@ -68,3 +68,9 @@ Some good instructions on what parameters need to be set and why
 
 List of topics/actions/services this package provides or uses
 ```
+
+## Dependencies
+All dependencies are kept in files to make it easy to keep track of:
+* External repository dependencies are kept in .repos files. To install these, you may run `vcs import --skip-existing --input filename.repos`
+* Apt package dependencies can be found in the packages.txt file. To install all of these at once, you may run `xargs -a packages.txt sudo apt-get install`. Alternatively you may install them individually as you please.
+* Python dependencies are kept in the requirements.txt file. To install these you may run `pip install -r requirements.txt`
