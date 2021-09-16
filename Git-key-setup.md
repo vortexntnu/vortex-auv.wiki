@@ -1,5 +1,14 @@
 Since the fall of 2021, authenticating with GitHub through username/password in the terminal has been deprecated, and so to fully utilize our GitHub page, you will need to set up your SSH keys and PAT (Personal Access Token)
 
+Firstly, if you have not set up git already, configure your name and email by 
+```
+git config --global user.name "FIRST_NAME LAST_NAME"
+```
+and
+```
+git config --global user.email "MY_NAME@example.com"
+```
+
 
 ## SSH keys
 
