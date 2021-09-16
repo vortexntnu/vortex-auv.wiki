@@ -6,7 +6,7 @@ git config --global user.name "FIRST_NAME LAST_NAME"
 ```
 and
 ```
-git config --global user.email "MY_NAME@example.com"
+git config --global user.email "your_email@example.com"
 ```
 
 
