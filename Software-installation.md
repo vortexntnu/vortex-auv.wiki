@@ -10,19 +10,10 @@
 
 ## Step 1: Create a ROS workspace
 
-1. creating and initializing a catkin workspace:
+1. creating a catkin workspace:
 	```bash
 	mkdir -p ~/vortex_ws/src && cd ~/vortex_ws
-	catkin build
 	```
-	
-2. source the current workspace:
-	```bash
-	echo "source ~/vortex_ws/devel/setup.bash" >> ~/.bashrc
-	```
-	
-3. close the current terminal.
-
 
 ## Step 2: Download the required repositories and dependencies
 
@@ -57,10 +48,21 @@
 	vcs import --skip-existing --input Vortex-AUV/dependencies.repos
 	```
 
-7. Compile by running "catkin build" inside the workspace:
+## Build and source the workspace
+
+1. creating a catkin workspace:
 	```bash
-	 cd ~/vortex_ws/ && catkin build
+	cd ~/vortex_ws
+	catkin build
 	```
+	
+2. source the current workspace:
+	```bash
+	echo "source ~/vortex_ws/devel/setup.bash" >> ~/.bashrc
+	```
+	
+3. close the current terminal.
+
 
 ## Step 4 (IF USING CAMERA): Install the ZED-ROS-Wrapper
 [Official documentation](https://www.stereolabs.com/docs/ros/)
