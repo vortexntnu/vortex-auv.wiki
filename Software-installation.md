@@ -10,7 +10,7 @@
 
 ## Step 1: Create a ROS workspace
 
-1. creating a catkin workspace:
+1. creating a workspace:
 	```bash
 	mkdir -p ~/vortex_ws/src && cd ~/vortex_ws
 	```
@@ -50,13 +50,13 @@
 
 ## Build and source the workspace
 
-1. creating a catkin workspace:
+1. Build the workspace:
 	```bash
 	cd ~/vortex_ws
 	catkin build
 	```
 	
-2. source the current workspace:
+2. Add automatic sourcing of the workspace when opening a terminal window:
 	```bash
 	echo "source ~/vortex_ws/devel/setup.bash" >> ~/.bashrc
 	```
