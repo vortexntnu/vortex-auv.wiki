@@ -28,7 +28,7 @@ sudo apt install xclip
 xclip -selection clipboard < ~/.ssh/id_ed25519.pub
 ```
 
-2. In the upper-right corner of any page, click your profile photo, then click Settings. 
+2. In the upper-right corner of any page (on GitHub), click your profile photo, then click Settings. 
 3. In the user settings sidebar, click SSH and GPG keys. 
 4. Click New SSH key or Add SSH key. 
 5. In the "Title" field, add a descriptive label for the new key. 
