@@ -9,6 +9,7 @@ User Manual
     - [[Beluga hardware configuration]]
     - [[Beluga vision]]
         - [[Object detection]]
+        - [[SLAM]]
     - [[Water proofing]]
 - [[Manta]]
     - [[Connecting to Manta]]
