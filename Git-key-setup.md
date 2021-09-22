@@ -32,7 +32,7 @@ xclip -selection clipboard < ~/.ssh/id_ed25519.pub
 3. In the user settings sidebar, click SSH and GPG keys. 
 4. Click New SSH key or Add SSH key. 
 5. In the "Title" field, add a descriptive label for the new key. 
-6. Paste your key into the "Key" field. 
+6. Paste (CTRL-V) your key into the "Key" field. IF you did step 1 correctly, it will already be in your clipboard
 7. Click Add SSH key. 
 
 ## PAT
