@@ -53,6 +53,7 @@
 1. Build the workspace:
 	```bash
 	cd ~/vortex_ws
+        source /opt/ros/melodic/setup.bash
 	catkin build
 	```
 	
