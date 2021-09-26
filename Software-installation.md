@@ -92,12 +92,9 @@
 3. Clone the zed-ros-wrapper and zed-ros-interfaces repos:
 
 ```bash
-git clone https://github.com/stereolabs/zed-ros-wrapper.git
+git clone https://github.com/stereolabs/zed-ros-wrapper --recursive
 ```
 
-```bash
-git clone https://github.com/stereolabs/zed-ros-interfaces.git
-```
 
 4. Jump up to parent directory:
 	```bash
