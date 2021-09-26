@@ -64,8 +64,14 @@
 	
 3. close the current terminal.
 
+# Optional steps
+The steps you find below are optional, but required for some uses of the vortex software stack.
 
-## Step 4 (IF USING CAMERA): Install the ZED-ROS-Wrapper
+## Vortex Simulator
+In case you wish to use the simulator for testing (which should be often!) you can follow the steps [**here**](https://github.com/vortexntnu/Vortex-Simulator/blob/development/README.md)
+
+## Install the ZED-ROS-Wrapper  
+Perform these steps if you are using the Zed camera.
 [Official documentation](https://www.stereolabs.com/docs/ros/)
 
 1. Download and install ZED SDK
@@ -116,11 +122,11 @@ git clone https://github.com/stereolabs/zed-ros-wrapper --recursive
 	 source ./devel/setup.bash
 	```
 
-# Vortex-Simulator installation
+# Vortex-Simulator Docker installation
 
 ## Prerequisites
 
-* Ubuntu 20
+* Docker
 * ROS noetic
 * Vortex-AUV must be installed
 
