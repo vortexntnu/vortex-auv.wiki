@@ -165,3 +165,7 @@ You will (maybe) see an image popping up.
 ```
 roslaunch darknet_ros darknet_ros.launch
 ``` 
+
+
+## YOLO online
+https://colab.research.google.com/drive/1xdjyBiY75MAVRSjgmiqI7pbRLn58VrbE?usp=sharing#scrollTo=M_btEC1N-YkS
