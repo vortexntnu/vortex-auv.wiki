@@ -45,7 +45,7 @@
 6. Fetch the other required repositories
 	```
 	cd ~/vortex_ws/src
-	vcs import --skip-existing --input Vortex-AUV/dependencies.repos
+	sudo vcs import --skip-existing --input Vortex-AUV/dependencies.repos
 	```
 
 ## Build and source the workspace
