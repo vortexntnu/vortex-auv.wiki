@@ -24,7 +24,11 @@ When prompted, just press enter until you are done. You now have an ssh key on y
 1. Run the following commands to get the key you just generated copied to your clipboard:
 ```
 sudo apt update
+```
+```
 sudo apt install xclip
+```
+```
 xclip -selection clipboard < ~/.ssh/id_ed25519.pub
 ```
 
@@ -41,8 +45,14 @@ A Personal Access Token is a way to authenticate yourself without the use of a u
 1. Run the following commands to setup git with libsecret:
 ```
 sudo apt-get install libsecret-1-0 libsecret-1-dev
+```
+```
 cd /usr/share/doc/git/contrib/credential/libsecret
+```
+```
 sudo make
+```
+```
 git config --global credential.helper /usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret
 ```
 
